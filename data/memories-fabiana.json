@@ -15,6 +15,30 @@
       "category": "event",
       "decade": "1990s",
       "place": "Centrum"
+    },
+    {
+      "id": "punk-1980s",
+      "title": "Punk nights",
+      "theme": "Punk",
+      "category": "scene",
+      "decade": "1990s",
+      "place": "Centrum"
+    },
+    {
+      "id": "match-day",
+      "title": "Match day at PSV",
+      "theme": "Football",
+      "category": "event",
+      "decade": "1990s",
+      "place": "Strijp"
+    },
+    {
+      "id": "match-day-2000s",
+      "title": "Match day at PSV",
+      "theme": "Football",
+      "category": "event",
+      "decade": "2000s",
+      "place": "Strijp"
     }
   ],
   "memories": [
@@ -24,8 +48,8 @@
       "type": "photo",
       "title": "The first GLOW nights",
       "decade": "2000s",
-      "place": "Centrum",
-      "sharedBy": "Wikimedia Commons",
+      "place": "Catharinakerk",
+      "sharedBy": "Marieke V.",
       "story": "The whole city came out to walk the light route in November.",
       "src": "/memories/2000s/glow-01.jpg"
     },
@@ -35,8 +59,8 @@
       "type": "photo",
       "title": "Light on the old buildings",
       "decade": "2000s",
-      "place": "Centrum",
-      "sharedBy": "Wikimedia Commons",
+      "place": "Stadhuisplein",
+      "sharedBy": "Henk B.",
       "src": "/memories/2000s/glow-02.jpg"
     },
     {
@@ -45,8 +69,8 @@
       "type": "photo",
       "title": "Walking the route",
       "decade": "2000s",
-      "place": "Centrum",
-      "sharedBy": "Wikimedia Commons",
+      "place": "Ketelhuisplein, Strijp-S",
+      "sharedBy": "Yusuf K.",
       "src": "/memories/2000s/glow-03.jpg"
     },
     {
@@ -55,8 +79,8 @@
       "type": "photo",
       "title": "Colours in the dark",
       "decade": "2000s",
-      "place": "Centrum",
-      "sharedBy": "Wikimedia Commons",
+      "place": "Van Abbemuseum",
+      "sharedBy": "Lotte de G.",
       "src": "/memories/2000s/glow-04.jpg"
     },
     {
@@ -65,8 +89,8 @@
       "type": "photo",
       "title": "Everyone looking up",
       "decade": "2000s",
-      "place": "Centrum",
-      "sharedBy": "Wikimedia Commons",
+      "place": "18 Septemberplein",
+      "sharedBy": "Priya R.",
       "src": "/memories/2000s/glow-05.jpg"
     },
     {
@@ -75,8 +99,8 @@
       "type": "photo",
       "title": "The last night of GLOW",
       "decade": "2000s",
-      "place": "Centrum",
-      "sharedBy": "Wikimedia Commons",
+      "place": "Stationsplein",
+      "sharedBy": "Bram J.",
       "src": "/memories/2000s/glow-06.jpg"
     },
     {
@@ -85,21 +109,20 @@
       "type": "video",
       "title": "Waterfalls of light",
       "decade": "2000s",
-      "place": "Centrum",
-      "sharedBy": "YouTube",
+      "place": "Stadswandelpark",
+      "sharedBy": "Fatima E.",
       "src": "/memories/2000s/glow-07.mp4",
       "cover": "/memories/2000s/glow-06.jpg",
       "duration": "0:20"
     },
-
     {
       "id": "carnaval-01",
       "collectionId": "carnaval-1990s",
       "type": "photo",
       "title": "Lampegat on the Markt",
       "decade": "1990s",
-      "place": "Centrum",
-      "sharedBy": "[source]",
+      "place": "Markt",
+      "sharedBy": "Gerard M.",
       "story": "Five days of music, costumes and nobody going home early.",
       "src": "/memories/1990s/carnaval-01.jpg"
     },
@@ -109,8 +132,8 @@
       "type": "photo",
       "title": "The parade comes through",
       "decade": "1990s",
-      "place": "Centrum",
-      "sharedBy": "[source]",
+      "place": "Vestdijk",
+      "sharedBy": "Anouk S.",
       "src": "/memories/1990s/carnaval-02.jpg"
     },
     {
@@ -119,8 +142,8 @@
       "type": "photo",
       "title": "Costumes from the attic",
       "decade": "1990s",
-      "place": "Centrum",
-      "sharedBy": "[source]",
+      "place": "Woensel",
+      "sharedBy": "Ria van L.",
       "src": "/memories/1990s/carnaval-03.jpg"
     },
     {
@@ -129,8 +152,8 @@
       "type": "video",
       "title": "Dancing in the street",
       "decade": "1990s",
-      "place": "Centrum",
-      "sharedBy": "[source]",
+      "place": "Kruisstraat",
+      "sharedBy": "Dennis P.",
       "src": "/memories/1990s/carnaval-04.mp4",
       "cover": "/memories/1990s/carnaval-01.jpg",
       "duration": "0:20"
@@ -142,7 +165,7 @@
       "title": "Concert pub",
       "decade": "1990s",
       "place": "Stratumseind",
-      "sharedBy": "[mary]",
+      "sharedBy": "Mary H.",
       "src": "/memories/1990s/punk-01.jpg",
       "story": "The bars on Stratumseind had a band playing almost every weekend."
     },
@@ -153,7 +176,7 @@
       "title": "Live at the Effenaar",
       "decade": "1990s",
       "place": "Effenaar, Dommelstraat",
-      "sharedBy": "[source]",
+      "sharedBy": "Rob T.",
       "src": "/memories/1990s/punk-02.jpg",
       "story": "Loud, sweaty and packed. Everyone ended up at the Effenaar sooner or later."
     },
@@ -164,7 +187,7 @@
       "title": "Front row",
       "decade": "1990s",
       "place": "Wilhelminaplein",
-      "sharedBy": "[source]",
+      "sharedBy": "Sandra K.",
       "src": "/memories/1990s/punk-03.jpg",
       "story": "We stood right at the front, so close we could touch the speakers."
     },
@@ -175,7 +198,7 @@
       "title": "Before the show",
       "decade": "1990s",
       "place": "Kleine Berg",
-      "sharedBy": "[source]",
+      "sharedBy": "Mehmet A.",
       "src": "/memories/1990s/punk-04.jpg",
       "story": "Meeting friends outside, leather jackets and safety pins everywhere."
     },
@@ -186,9 +209,125 @@
       "title": "Last round",
       "decade": "1990s",
       "place": "Markt",
-      "sharedBy": "[source]",
+      "sharedBy": "Ingrid W.",
       "src": "/memories/1990s/punk-05.jpg",
       "story": "After the gig the whole crowd moved to the Markt until closing time."
+    },
+    {
+      "id": "matchday90-01",
+      "collectionId": "match-day",
+      "type": "video",
+      "title": "Singing in the stands",
+      "decade": "1990s",
+      "place": "Philips Stadion",
+      "sharedBy": "Wim D.",
+      "src": "/memories/1990s/matchday-01.mp4",
+      "cover": "/memories/1990s/matchday-02.jpg",
+      "duration": "0:20",
+      "story": "You could hear the stadium from the other side of the city."
+    },
+    {
+      "id": "matchday90-02",
+      "collectionId": "match-day",
+      "type": "photo",
+      "title": "Walking to the stadium",
+      "decade": "1990s",
+      "place": "Frederiklaan",
+      "sharedBy": "Kees R.",
+      "src": "/memories/1990s/matchday-02.jpg",
+      "story": "On match day the whole street turned red and white."
+    },
+    {
+      "id": "matchday90-03",
+      "collectionId": "match-day",
+      "type": "photo",
+      "title": "Same seats every week",
+      "decade": "1990s",
+      "place": "Philipsdorp",
+      "sharedBy": "Ahmed B.",
+      "src": "/memories/1990s/matchday-03.jpg",
+      "story": "Same seats, same people around us, every single home game."
+    },
+    {
+      "id": "matchday90-04",
+      "collectionId": "match-day",
+      "type": "photo",
+      "title": "Under the lights",
+      "decade": "1990s",
+      "place": "Stratumseind",
+      "sharedBy": "Petra N.",
+      "src": "/memories/1990s/matchday-04.jpg",
+      "story": "After evening games we walked to Stratumseind, still singing."
+    },
+    {
+      "id": "matchday00-01",
+      "collectionId": "match-day-2000s",
+      "type": "photo",
+      "title": "Scarves on",
+      "decade": "2000s",
+      "place": "Gestel",
+      "sharedBy": "Jeroen H.",
+      "src": "/memories/2000s/matchday-01.jpg",
+      "story": "The whole neighbourhood around the stadium got ready together."
+    },
+    {
+      "id": "matchday00-02",
+      "collectionId": "match-day-2000s",
+      "type": "photo",
+      "title": "Before kick-off",
+      "decade": "2000s",
+      "place": "Frederiklaan",
+      "sharedBy": "Sanne K.",
+      "src": "/memories/2000s/matchday-02.jpg",
+      "story": "We always met at the same corner an hour before the game."
+    },
+    {
+      "id": "matchday00-03",
+      "collectionId": "match-day-2000s",
+      "type": "photo",
+      "title": "A full stadium",
+      "decade": "2000s",
+      "place": "Philips Stadion",
+      "sharedBy": "Ricardo S.",
+      "src": "/memories/2000s/matchday-03.jpg",
+      "story": "Every seat taken. You felt the stands move when PSV scored."
+    },
+    {
+      "id": "matchday00-04",
+      "collectionId": "match-day-2000s",
+      "type": "photo",
+      "title": "After the win",
+      "decade": "2000s",
+      "place": "Wilhelminaplein",
+      "sharedBy": "Noor E.",
+      "src": "/memories/2000s/matchday-04.jpg",
+      "story": "When PSV won, the bars on Wilhelminaplein were full until the morning."
+    },
+    {
+      "id": "matchday00-05",
+      "collectionId": "match-day-2000s",
+      "type": "video",
+      "title": "The goal",
+      "decade": "2000s",
+      "place": "Strijp",
+      "sharedBy": "Tom van B.",
+      "src": "/memories/2000s/matchday-05.mp4",
+      "cover": "/memories/2000s/matchday-03.jpg",
+      "duration": "0:20",
+      "story": "The moment the ball went in, everyone was hugging strangers."
+    },
+    {
+      "id": "matchday00-06",
+      "collectionId": "match-day-2000s",
+      "type": "video",
+      "title": "Champions on the Markt",
+      "decade": "2000s",
+      "place": "Markt",
+      "sharedBy": "Linda M.",
+      "src": "/memories/2000s/matchday-06.mp4",
+      "cover": "/memories/2000s/matchday-04.jpg",
+      "duration": "0:20",
+      "story": "The team brought the trophy to the Markt and the whole city came out."
     }
   ]
 }

@@ -134,6 +134,61 @@
       "src": "/memories/1990s/carnaval-04.mp4",
       "cover": "/memories/1990s/carnaval-01.jpg",
       "duration": "0:20"
+    },
+    {
+      "id": "punk-01",
+      "collectionId": "punk-1980s",
+      "type": "photo",
+      "title": "Concert pub",
+      "decade": "1990s",
+      "place": "Stratumseind",
+      "sharedBy": "[mary]",
+      "src": "/memories/1990s/punk-01.jpg",
+      "story": "The bars on Stratumseind had a band playing almost every weekend."
+    },
+    {
+      "id": "punk-02",
+      "collectionId": "punk-1980s",
+      "type": "photo",
+      "title": "Live at the Effenaar",
+      "decade": "1990s",
+      "place": "Effenaar, Dommelstraat",
+      "sharedBy": "[source]",
+      "src": "/memories/1990s/punk-02.jpg",
+      "story": "Loud, sweaty and packed. Everyone ended up at the Effenaar sooner or later."
+    },
+    {
+      "id": "punk-03",
+      "collectionId": "punk-1980s",
+      "type": "photo",
+      "title": "Front row",
+      "decade": "1990s",
+      "place": "Wilhelminaplein",
+      "sharedBy": "[source]",
+      "src": "/memories/1990s/punk-03.jpg",
+      "story": "We stood right at the front, so close we could touch the speakers."
+    },
+    {
+      "id": "punk-04",
+      "collectionId": "punk-1980s",
+      "type": "photo",
+      "title": "Before the show",
+      "decade": "1990s",
+      "place": "Kleine Berg",
+      "sharedBy": "[source]",
+      "src": "/memories/1990s/punk-04.jpg",
+      "story": "Meeting friends outside, leather jackets and safety pins everywhere."
+    },
+    {
+      "id": "punk-05",
+      "collectionId": "punk-1980s",
+      "type": "photo",
+      "title": "Last round",
+      "decade": "1990s",
+      "place": "Markt",
+      "sharedBy": "[source]",
+      "src": "/memories/1990s/punk-05.jpg",
+      "story": "After the gig the whole crowd moved to the Markt until closing time."
     }
   ]
 }

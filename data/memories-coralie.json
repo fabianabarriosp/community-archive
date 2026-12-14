@@ -1,4 +1,192 @@
 {
-  "collections": [],
-  "memories": []
+  "collections": [
+    {
+      "id": "carnaval-at-home",
+      "title": "Carnaval at home",
+      "theme": "Carnaval",
+      "decade": "1950s",
+      "place": "Gestel"
+    },
+    {
+      "id": "playing-on-the-steps",
+      "title": "Playing on the steps",
+      "theme": "Everyday",
+      "decade": "1950s",
+      "place": "Gestel"
+    },
+    {
+      "id": "carnaval-parade",
+      "title": "Carnaval parade",
+      "theme": "Carnaval",
+      "decade": "1960s",
+      "place": "Stratum"
+    },
+    {
+      "id": "the-city-centre",
+      "title": "The city centre",
+      "theme": "Everyday",
+      "decade": "1960s",
+      "place": "Centrum"
+    },
+    {
+      "id": "vastenavond-1977",
+      "title": "Vastenavond, 1977",
+      "theme": "Carnaval",
+      "decade": "1970s",
+      "place": "Centrum"
+    },
+    {
+      "id": "philips-at-work",
+      "title": "Philips at work",
+      "theme": "Philips",
+      "decade": "1970s",
+      "place": "Strijp"
+    },
+    {
+      "id": "wonderland-summer-1976",
+      "title": "Wonderland, summer 1976",
+      "theme": "Everyday",
+      "decade": "1970s",
+      "place": "Woensel-Zuid"
+    }
+  ],
+  "memories": [
+    {
+      "id": "carnaval-at-home-1",
+      "collectionId": "carnaval-at-home",
+      "type": "photo",
+      "title": "Carnaval party with masks",
+      "decade": "1950s",
+      "place": "Gestel",
+      "sharedBy": "Riet",
+      "src": "/memories/coralie/masks.jpg",
+      "story": "Every year the whole street came to our living room. Nobody knew who was behind which mask."
+    },
+    {
+      "id": "carnaval-at-home-2",
+      "collectionId": "carnaval-at-home",
+      "type": "photo",
+      "title": "The carnaval prince and his court",
+      "decade": "1950s",
+      "place": "Gestel",
+      "sharedBy": "Henk",
+      "src": "/memories/coralie/prince.jpg",
+      "story": "My uncle was prince that year. He practised his speech in front of the mirror for weeks."
+    },
+    {
+      "id": "carnaval-at-home-3",
+      "collectionId": "carnaval-at-home",
+      "type": "photo",
+      "title": "Dressed up at home",
+      "decade": "1950s",
+      "place": "Gestel",
+      "sharedBy": "Ans",
+      "src": "/memories/coralie/dressedup.jpg"
+    },
+    {
+      "id": "carnaval-at-home-song",
+      "collectionId": "carnaval-at-home",
+      "type": "audio",
+      "title": "Oeteldonk carnaval song",
+      "decade": "1950s",
+      "place": "Gestel",
+      "sharedBy": "Henk",
+      "story": "We sang this every year in the kitchen. My father recorded it on his first tape recorder.",
+      "src": "/memories/coralie/oeteldonk-song.mp3",
+      "cover": "/memories/coralie/masks.jpg",
+      "duration": "2:41"
+    },
+    {
+      "id": "playing-on-the-steps-1",
+      "collectionId": "playing-on-the-steps",
+      "type": "photo",
+      "title": "Playing on the steps",
+      "decade": "1950s",
+      "place": "Gestel",
+      "sharedBy": "Wim",
+      "src": "/memories/coralie/steps.jpg"
+    },
+    {
+      "id": "carnaval-parade-1",
+      "collectionId": "carnaval-parade",
+      "type": "photo",
+      "title": "The float comes past",
+      "decade": "1960s",
+      "place": "Stratum",
+      "sharedBy": "Joost",
+      "src": "/memories/coralie/float.jpg",
+      "story": "We stood on the kerb for hours just to see our neighbours ride past on top of it."
+    },
+    {
+      "id": "carnaval-parade-2",
+      "collectionId": "carnaval-parade",
+      "type": "photo",
+      "title": "Giant heads in the parade",
+      "decade": "1960s",
+      "place": "Stratum",
+      "sharedBy": "Mo",
+      "src": "/memories/coralie/giantheads.jpg"
+    },
+    {
+      "id": "the-city-centre-1",
+      "collectionId": "the-city-centre",
+      "type": "photo",
+      "title": "Grand Bazar on the corner",
+      "decade": "1960s",
+      "place": "Centrum",
+      "sharedBy": "Truus",
+      "src": "/memories/coralie/grandbazar.jpg"
+    },
+    {
+      "id": "the-city-centre-2",
+      "collectionId": "the-city-centre",
+      "type": "photo",
+      "title": "The crossroads at rush hour",
+      "decade": "1960s",
+      "place": "Centrum",
+      "sharedBy": "Kees",
+      "src": "/memories/coralie/crossroads.jpg"
+    },
+    {
+      "id": "vastenavond-1977-1",
+      "collectionId": "vastenavond-1977",
+      "type": "photo",
+      "title": "Lampshade hat on the market",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Lotte",
+      "src": "/memories/coralie/vastenavond.jpg"
+    },
+    {
+      "id": "philips-at-work-1",
+      "collectionId": "philips-at-work",
+      "type": "photo",
+      "title": "The Lichttoren at night shift",
+      "decade": "1970s",
+      "place": "Strijp",
+      "sharedBy": "Gerrit",
+      "src": "/memories/coralie/lichttoren.jpg",
+      "story": "Half the town worked here. You could set your clock by the bikes going in."
+    },
+    {
+      "id": "philips-at-work-2",
+      "collectionId": "philips-at-work",
+      "type": "photo",
+      "title": "First look at the compact disc",
+      "decade": "1970s",
+      "place": "Strijp",
+      "sharedBy": "Piet",
+      "src": "/memories/coralie/cd1979.jpg"
+    },
+    {
+      "id": "wonderland-summer-1976-1",
+      "collectionId": "wonderland-summer-1976",
+      "type": "photo",
+      "title": "The carousel at Wonderland",
+      "decade": "1970s",
+      "place": "Woensel-Zuid",
+      "sharedBy": "Marja",
+      "src": "/memories/coralie/wonderland.jpg"
+    }
+  ]
 }

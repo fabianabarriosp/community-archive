@@ -3,13 +3,17 @@ import Link from 'next/link';
 import Heading from '@/components/ui/Heading';
 
 const groups: { title: string; who: string; links: [string, string][] }[] = [
-  { title: 'iPad', who: 'Coralie', links: [] },
+  { title: 'iPad', who: 'Coralie', links: [
+    ['/ipad', '(P) Intro - Touch to start'], ['/ipad/discover', '(P) Discover map + Timeline'], ['/ipad/discover?list=closed', '(P) Discover · list closed'],
+    ['/ipad/years', '(P) Year Picker'], ['/ipad/empty?place=Woensel-Noord', '(P) Empty Result'], ['/ipad/still-there', '(P) Are you still there?'],
+    ['/ipad/collections', '(P) Collections overview'], ['/ipad/sound?c=carnaval-at-home', '(P) Collection with sound'],
+  ] },
   { title: 'iPad', who: 'Fabiana', links: [
     ['/ipad/collection?c=punks-at-the-pub', 'I7 · Collection p1'], ['/ipad/collection?c=punks-at-the-pub&p=2', 'I7 · Collection p2'],
     ['/ipad/memory?m=punks-1', 'I8 · Memory: photo'], ['/ipad/memory?m=punks-4', 'I8 · Memory: video'], ['/ipad/memory?m=punks-2', 'I8 · Memory: music'],
     ['/ipad/add?c=punks-at-the-pub', 'I9 · Add your memory'], ['/ipad/desk?c=punks-at-the-pub', 'I10 · Library desk'],
   ] },
-  { title: 'Wall', who: 'Coralie + Fabiana', links: [['/wall/video', 'W6 · Video playing'], ['/wall/adding', 'W7 · Adding a memory']] },
+  { title: 'Wall', who: 'Coralie + Fabiana', links: [['/wall/overview', '(W) Overview · LIVE, open this on the projector'], ['/wall/preview', '(W) Preview'], ['/wall/sound', '(W) Sound playing'], ['/wall/empty', '(W) Empty result'], ['/wall/video', 'W6 · Video playing'], ['/wall/adding', 'W7 · Adding a memory']] },
   { title: 'Phone', who: 'Fabiana', links: [
     ['/phone/upload?c=punks-at-the-pub', 'P1 · Upload form'], ['/phone/upload/thanks?c=punks-at-the-pub', 'P1 · Thank you'],
     ['/phone/removal?m=punks-1', 'P2 · Removal request'], ['/phone/removal/sent', 'P2 · Request sent'],

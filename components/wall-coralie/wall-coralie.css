@@ -1,0 +1,51 @@
+/* Coralie — wall screens (1920 × 1080 stage). All classes start with "wc-".
+   Moody, almost no text, nothing that looks tappable: the wall is for looking. */
+
+.wc-stage { position: fixed; inset: 0; overflow: hidden; background: #000; cursor: none; }
+.wc-canvas { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: 50% 50%; overflow: hidden; background: #000; color: #fff; }
+.wc-full { position: absolute; inset: 0; width: 1920px; height: 1080px; display: block; }
+.wc-layer { position: absolute; inset: 0; opacity: 0; transition: opacity .9s ease; pointer-events: none; }
+.wc-layer--on { opacity: 1; }
+
+/* ---------- preview: grow in place ---------- */
+.wc-screen { position: absolute; background: #141414 center / cover no-repeat; transition: opacity .7s ease; box-shadow: 0 0 0 2.5px #0d0d0d; }
+.wc-grown { position: absolute; padding: 3px; background: #0d0d0d; box-shadow: 0 0 0 10px #000; animation: wc-grow .9s cubic-bezier(.2, .8, .2, 1) both; }
+.wc-grown__img { display: block; width: 100%; height: 100%; background: #222 center / cover no-repeat; }
+.wc-grown__sound { width: 100%; height: 100%; display: grid; place-items: center; background: #121212; }
+@keyframes wc-grow { from { opacity: 0; transform: scale(.35); filter: brightness(.4); } to { opacity: 1; transform: none; filter: none; } }
+.wc-note { position: absolute; margin: 0; padding: 6px 10px; background: #000; font-size: 11px; font-weight: 700; letter-spacing: .24em; text-transform: uppercase; color: rgba(255, 255, 255, .55); animation: wc-in 1.2s .6s both; }
+@keyframes wc-in { from { opacity: 0; } to { opacity: 1; } }
+
+/* ---------- record ---------- */
+.wc-vinyl { position: relative; border-radius: 50%; background: repeating-radial-gradient(circle, #0e0e0e 0 2px, #1a1a1a 2px 4px); box-shadow: 0 30px 80px rgba(0, 0, 0, .6); }
+.wc-vinyl::after { content: ''; position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 30deg, transparent 0 20%, rgba(255, 255, 255, .06) 25%, transparent 30% 70%, rgba(255, 255, 255, .05) 75%, transparent 80%); }
+.wc-vinyl__label { position: absolute; inset: 33%; border-radius: 50%; background: #333 center / cover no-repeat; box-shadow: 0 0 0 4px #080808; }
+.wc-vinyl__label::after { content: ''; position: absolute; left: 50%; top: 50%; width: 3%; height: 3%; min-width: 8px; min-height: 8px; transform: translate(-50%, -50%); border-radius: 50%; background: #080808; }
+.wc-vinyl--spin .wc-vinyl__label { animation: wc-spin 3.4s linear infinite; }
+@keyframes wc-spin { to { transform: rotate(360deg); } }
+
+/* ---------- sound ---------- */
+.wc-sound { background: #000; }
+.wc-sound__back { position: absolute; inset: -20px; display: grid; grid-template-columns: repeat(6, 1fr); grid-template-rows: repeat(2, 1fr); gap: 6px; opacity: .22; filter: grayscale(.4); }
+.wc-sound__back span { background: #111 center / cover no-repeat; }
+.wc-sound__fade { position: absolute; inset: 0; background: radial-gradient(ellipse at 32% 50%, rgba(0, 0, 0, .25), rgba(0, 0, 0, .9) 70%); }
+.wc-sound__record { position: absolute; left: 180px; top: 220px; }
+.wc-sound__wave { position: absolute; left: 920px; top: 470px; width: 820px; height: 140px; display: flex; align-items: center; gap: 6px; }
+.wc-sound__wave span { flex: 1; background: var(--lime); border-radius: 0; transform-origin: center; transition: opacity .3s; }
+.wc-sound__wave--on span { animation: wc-bounce 1.1s ease-in-out infinite alternate; }
+@keyframes wc-bounce { from { transform: scaleY(.55); } to { transform: scaleY(1); } }
+.wc-sound__line { position: absolute; left: 920px; top: 660px; margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .24em; text-transform: uppercase; color: rgba(255, 255, 255, .6); }
+.wc-sound__line span { margin-left: 24px; color: var(--lime); }
+
+/* ---------- empty ---------- */
+.wc-empty { background: radial-gradient(ellipse at 50% 35%, #161616, #000 70%); }
+.wc-empty__title { position: absolute; left: 0; right: 0; top: 230px; margin: 0; text-align: center; font-size: 72px; font-weight: 300; letter-spacing: -.02em; color: rgba(255, 255, 255, .9); }
+.wc-empty__frames { position: absolute; left: 50%; top: 400px; width: 900px; height: 260px; transform: translateX(-50%); }
+.wc-empty__frames span { position: absolute; top: 20px; width: 260px; height: 190px; border: 2px dashed rgba(255, 255, 255, .22); animation: wc-wait 3.6s ease-in-out infinite; }
+.wc-empty__frames span:nth-child(1) { left: 20px; transform: rotate(-3deg); }
+.wc-empty__frames span:nth-child(2) { left: 320px; top: 40px; animation-delay: -1.2s; }
+.wc-empty__frames span:nth-child(3) { left: 620px; transform: rotate(3deg); animation-delay: -2.4s; }
+@keyframes wc-wait { 50% { border-color: rgba(200, 255, 46, .45); } }
+.wc-empty__count { position: absolute; left: 50%; top: 700px; transform: translateX(-50%); margin: 0; padding: 8px 14px; background: #111; font-size: 12px; font-weight: 700; letter-spacing: .24em; text-transform: uppercase; color: rgba(255, 255, 255, .6); white-space: nowrap; }
+.wc-empty__name { position: absolute; left: 0; right: 0; bottom: -90px; margin: 0; text-align: center; font-size: 260px; font-weight: 700; letter-spacing: -.04em; line-height: 1; white-space: nowrap;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .18), rgba(255, 255, 255, 0) 75%); -webkit-background-clip: text; background-clip: text; color: transparent; }

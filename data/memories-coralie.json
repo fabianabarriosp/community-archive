@@ -1,34 +1,6 @@
 {
   "collections": [
     {
-      "id": "carnaval-at-home",
-      "title": "Carnaval at home",
-      "theme": "Carnaval",
-      "decade": "1950s",
-      "place": "Gestel"
-    },
-    {
-      "id": "playing-on-the-steps",
-      "title": "Playing on the steps",
-      "theme": "Everyday",
-      "decade": "1950s",
-      "place": "Gestel"
-    },
-    {
-      "id": "carnaval-parade",
-      "title": "Carnaval parade",
-      "theme": "Carnaval",
-      "decade": "1960s",
-      "place": "Stratum"
-    },
-    {
-      "id": "the-city-centre",
-      "title": "The city centre",
-      "theme": "Everyday",
-      "decade": "1960s",
-      "place": "Centrum"
-    },
-    {
       "id": "vastenavond-1977",
       "title": "Vastenavond, 1977",
       "theme": "Carnaval",
@@ -48,105 +20,16 @@
       "theme": "Everyday",
       "decade": "1970s",
       "place": "Woensel-Zuid"
+    },
+    {
+      "id": "punks-at-the-pub",
+      "title": "Punks at the pub",
+      "theme": "Punk",
+      "decade": "1980s",
+      "place": "Centrum"
     }
   ],
   "memories": [
-    {
-      "id": "carnaval-at-home-1",
-      "collectionId": "carnaval-at-home",
-      "type": "photo",
-      "title": "Carnaval party with masks",
-      "decade": "1950s",
-      "place": "Gestel",
-      "sharedBy": "Riet",
-      "src": "/memories/coralie/masks.jpg",
-      "story": "Every year the whole street came to our living room. Nobody knew who was behind which mask."
-    },
-    {
-      "id": "carnaval-at-home-2",
-      "collectionId": "carnaval-at-home",
-      "type": "photo",
-      "title": "The carnaval prince and his court",
-      "decade": "1950s",
-      "place": "Gestel",
-      "sharedBy": "Henk",
-      "src": "/memories/coralie/prince.jpg",
-      "story": "My uncle was prince that year. He practised his speech in front of the mirror for weeks."
-    },
-    {
-      "id": "carnaval-at-home-3",
-      "collectionId": "carnaval-at-home",
-      "type": "photo",
-      "title": "Dressed up at home",
-      "decade": "1950s",
-      "place": "Gestel",
-      "sharedBy": "Ans",
-      "src": "/memories/coralie/dressedup.jpg"
-    },
-    {
-      "id": "carnaval-at-home-song",
-      "collectionId": "carnaval-at-home",
-      "type": "audio",
-      "title": "Oeteldonk carnaval song",
-      "decade": "1950s",
-      "place": "Gestel",
-      "sharedBy": "Henk",
-      "story": "We sang this every year in the kitchen. My father recorded it on his first tape recorder.",
-      "src": "/memories/coralie/oeteldonk-song.mp3",
-      "cover": "/memories/coralie/masks.jpg",
-      "duration": "2:41"
-    },
-    {
-      "id": "playing-on-the-steps-1",
-      "collectionId": "playing-on-the-steps",
-      "type": "photo",
-      "title": "Playing on the steps",
-      "decade": "1950s",
-      "place": "Gestel",
-      "sharedBy": "Wim",
-      "src": "/memories/coralie/steps.jpg"
-    },
-    {
-      "id": "carnaval-parade-1",
-      "collectionId": "carnaval-parade",
-      "type": "photo",
-      "title": "The float comes past",
-      "decade": "1960s",
-      "place": "Stratum",
-      "sharedBy": "Joost",
-      "src": "/memories/coralie/float.jpg",
-      "story": "We stood on the kerb for hours just to see our neighbours ride past on top of it."
-    },
-    {
-      "id": "carnaval-parade-2",
-      "collectionId": "carnaval-parade",
-      "type": "photo",
-      "title": "Giant heads in the parade",
-      "decade": "1960s",
-      "place": "Stratum",
-      "sharedBy": "Mo",
-      "src": "/memories/coralie/giantheads.jpg"
-    },
-    {
-      "id": "the-city-centre-1",
-      "collectionId": "the-city-centre",
-      "type": "photo",
-      "title": "Grand Bazar on the corner",
-      "decade": "1960s",
-      "place": "Centrum",
-      "sharedBy": "Truus",
-      "src": "/memories/coralie/grandbazar.jpg"
-    },
-    {
-      "id": "the-city-centre-2",
-      "collectionId": "the-city-centre",
-      "type": "photo",
-      "title": "The crossroads at rush hour",
-      "decade": "1960s",
-      "place": "Centrum",
-      "sharedBy": "Kees",
-      "src": "/memories/coralie/crossroads.jpg"
-    },
     {
       "id": "vastenavond-1977-1",
       "collectionId": "vastenavond-1977",
@@ -155,7 +38,7 @@
       "decade": "1970s",
       "place": "Centrum",
       "sharedBy": "Lotte",
-      "src": "/memories/coralie/vastenavond.jpg"
+      "src": "/memories/1970s/vastenavond-01.jpg"
     },
     {
       "id": "philips-at-work-1",
@@ -165,7 +48,7 @@
       "decade": "1970s",
       "place": "Strijp",
       "sharedBy": "Gerrit",
-      "src": "/memories/coralie/lichttoren.jpg",
+      "src": "/memories/1970s/philips-01.jpg",
       "story": "Half the town worked here. You could set your clock by the bikes going in."
     },
     {
@@ -176,7 +59,7 @@
       "decade": "1970s",
       "place": "Strijp",
       "sharedBy": "Piet",
-      "src": "/memories/coralie/cd1979.jpg"
+      "src": "/memories/1970s/philips-02.jpg"
     },
     {
       "id": "wonderland-summer-1976-1",
@@ -186,7 +69,97 @@
       "decade": "1970s",
       "place": "Woensel-Zuid",
       "sharedBy": "Marja",
-      "src": "/memories/coralie/wonderland.jpg"
+      "src": "/memories/1970s/wonderland-01.jpg"
+    },
+    {
+      "id": "punks-1",
+      "collectionId": "punks-at-the-pub",
+      "type": "photo",
+      "title": "Saturday night before the gig",
+      "decade": "1980s",
+      "place": "Centrum",
+      "sharedBy": "Joost",
+      "story": "We met here before every concert. The hair took longer than the bus ride, and nobody ever paid for the first round.",
+      "src": "/memories/1980s/punks-1.jpg"
+    },
+    {
+      "id": "punks-2",
+      "collectionId": "punks-at-the-pub",
+      "type": "audio",
+      "title": "The jukebox corner",
+      "decade": "1980s",
+      "place": "Centrum",
+      "sharedBy": "Mieke",
+      "story": "This song played every Saturday. If you put a coin in, everybody knew it was you.",
+      "src": "/memories/1980s/punks-2.mp3",
+      "cover": "/memories/1980s/punks-2-cover.jpg",
+      "duration": "0:45"
+    },
+    {
+      "id": "punks-3",
+      "collectionId": "punks-at-the-pub",
+      "type": "photo",
+      "title": "Mohawks on the market square",
+      "decade": "1980s",
+      "place": "Centrum",
+      "sharedBy": "Sanne",
+      "src": "/memories/1980s/punks-3.jpg"
+    },
+    {
+      "id": "punks-4",
+      "collectionId": "punks-at-the-pub",
+      "type": "video",
+      "title": "Sound check",
+      "decade": "1980s",
+      "place": "Effenaar",
+      "sharedBy": "Ruud",
+      "story": "My brother filmed it on his first camcorder. You can hear the whole pub shouting along.",
+      "src": "/memories/1980s/punks-4.mp4",
+      "cover": "/memories/1980s/punks-4.jpg",
+      "duration": "0:20",
+      "subtitles": "“One, two… one, two, three, four!”"
+    },
+    {
+      "id": "punks-5",
+      "collectionId": "punks-at-the-pub",
+      "type": "story",
+      "title": "Why we came here",
+      "decade": "1980s",
+      "place": "Centrum",
+      "sharedBy": "Joost",
+      "story": "We met here before every concert. The hair took longer than the bus ride."
+    },
+    {
+      "id": "punks-6",
+      "collectionId": "punks-at-the-pub",
+      "type": "photo",
+      "title": "Leather and safety pins",
+      "decade": "1980s",
+      "place": "Centrum",
+      "sharedBy": "Ans",
+      "src": "/memories/1980s/punks-6.jpg"
+    },
+    {
+      "id": "punks-7",
+      "collectionId": "punks-at-the-pub",
+      "type": "photo",
+      "title": "Last bus home",
+      "decade": "1980s",
+      "place": "Centrum",
+      "sharedBy": "Ans",
+      "src": "/memories/1980s/punks-7.jpg"
+    },
+    {
+      "id": "punks-8",
+      "collectionId": "punks-at-the-pub",
+      "type": "video",
+      "title": "Stage diving",
+      "decade": "1980s",
+      "place": "Effenaar",
+      "sharedBy": "Ruud",
+      "src": "/memories/1980s/punks-8.mp4",
+      "cover": "/memories/1980s/punks-8.jpg",
+      "duration": "0:15"
     }
   ]
 }

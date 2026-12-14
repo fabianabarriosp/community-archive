@@ -1,0 +1,130 @@
+{
+  "collections": [
+    {
+      "id": "carnaval-at-home",
+      "title": "Carnaval at home",
+      "theme": "Carnaval",
+      "decade": "1950s",
+      "place": "Gestel"
+    },
+    {
+      "id": "playing-on-the-steps",
+      "title": "Playing on the steps",
+      "theme": "Everyday",
+      "decade": "1950s",
+      "place": "Gestel"
+    },
+    {
+      "id": "carnaval-parade",
+      "title": "Carnaval parade",
+      "theme": "Carnaval",
+      "decade": "1960s",
+      "place": "Stratum"
+    },
+    {
+      "id": "the-city-centre",
+      "title": "The city centre",
+      "theme": "Everyday",
+      "decade": "1960s",
+      "place": "Centrum"
+    }
+  ],
+  "memories": [
+    {
+      "id": "carnaval-at-home-1",
+      "collectionId": "carnaval-at-home",
+      "type": "photo",
+      "title": "Carnaval party with masks",
+      "decade": "1950s",
+      "place": "Gestel",
+      "sharedBy": "Riet",
+      "src": "/memories/1950s/carnaval-home-01.jpg",
+      "story": "Every year the whole street came to our living room. Nobody knew who was behind which mask."
+    },
+    {
+      "id": "carnaval-at-home-2",
+      "collectionId": "carnaval-at-home",
+      "type": "photo",
+      "title": "The carnaval prince and his court",
+      "decade": "1950s",
+      "place": "Gestel",
+      "sharedBy": "Henk",
+      "src": "/memories/1950s/carnaval-home-02.jpg",
+      "story": "My uncle was prince that year. He practised his speech in front of the mirror for weeks."
+    },
+    {
+      "id": "carnaval-at-home-3",
+      "collectionId": "carnaval-at-home",
+      "type": "photo",
+      "title": "Dressed up at home",
+      "decade": "1950s",
+      "place": "Gestel",
+      "sharedBy": "Ans",
+      "src": "/memories/1950s/carnaval-home-03.jpg"
+    },
+    {
+      "id": "carnaval-at-home-song",
+      "collectionId": "carnaval-at-home",
+      "type": "audio",
+      "title": "Oeteldonk carnaval song",
+      "decade": "1950s",
+      "place": "Gestel",
+      "sharedBy": "Henk",
+      "story": "We sang this every year in the kitchen. My father recorded it on his first tape recorder.",
+      "src": "/memories/1950s/carnaval-home-04.mp3",
+      "cover": "/memories/1950s/carnaval-home-01.jpg",
+      "duration": "2:41"
+    },
+    {
+      "id": "playing-on-the-steps-1",
+      "collectionId": "playing-on-the-steps",
+      "type": "photo",
+      "title": "Playing on the steps",
+      "decade": "1950s",
+      "place": "Gestel",
+      "sharedBy": "Wim",
+      "src": "/memories/1950s/steps-01.jpg"
+    },
+    {
+      "id": "carnaval-parade-1",
+      "collectionId": "carnaval-parade",
+      "type": "photo",
+      "title": "The float comes past",
+      "decade": "1960s",
+      "place": "Stratum",
+      "sharedBy": "Joost",
+      "src": "/memories/1960s/parade-01.jpg",
+      "story": "We stood on the kerb for hours just to see our neighbours ride past on top of it."
+    },
+    {
+      "id": "carnaval-parade-2",
+      "collectionId": "carnaval-parade",
+      "type": "photo",
+      "title": "Giant heads in the parade",
+      "decade": "1960s",
+      "place": "Stratum",
+      "sharedBy": "Mo",
+      "src": "/memories/1960s/parade-02.jpg"
+    },
+    {
+      "id": "the-city-centre-1",
+      "collectionId": "the-city-centre",
+      "type": "photo",
+      "title": "Grand Bazar on the corner",
+      "decade": "1960s",
+      "place": "Centrum",
+      "sharedBy": "Truus",
+      "src": "/memories/1960s/centre-01.jpg"
+    },
+    {
+      "id": "the-city-centre-2",
+      "collectionId": "the-city-centre",
+      "type": "photo",
+      "title": "The crossroads at rush hour",
+      "decade": "1960s",
+      "place": "Centrum",
+      "sharedBy": "Kees",
+      "src": "/memories/1960s/centre-02.jpg"
+    }
+  ]
+}

@@ -9,16 +9,25 @@ npm run dev      # then open http://localhost:3000
 ```
 Open a wall screen (e.g. /wall/adding) in a second browser window: the phone and iPad screens talk to it.
 
+## Use it on the real iPad, phone and wall
+1. Laptop, iPad and phone on the **same Wi-Fi**.
+2. Run `npm run dev`. The terminal shows two addresses: `Local: http://localhost:3000` and `Network: http://192.168.x.x:3000`.
+3. On the **iPad**: open the **Network** address (not localhost!) + a screen, e.g. `http://192.168.x.x:3000/ipad/collection?c=punks-at-the-pub`.
+4. On the **laptop / projector**: open the wall screen, e.g. `http://localhost:3000/wall/adding`.
+5. On the iPad tap **Save to my phone**, **Add your memory → With my phone** or **Is this you?** — a QR code appears. **Scan it with your phone camera** and the phone screen opens.
+6. Everything that changes the wall goes through `/api/wall`, so iPad, phone and wall stay in sync.
+
 ## Who owns what
 | Folder | Owner |
 |---|---|
-| `app/ipad/`, `components/ipad/` | Coralie |
+| `app/ipad/` (intro, discover, year picker, still there?, collections…), `components/ipad/` | Coralie |
+| `app/ipad/collection`, `memory`, `add`, `desk`, `components/ipad/fabiana/` | Fabiana |
 | `app/wall/overview`, `preview`, `sound` | Coralie |
 | `app/wall/video`, `app/wall/adding`, `components/wall/` | Fabiana |
 | `app/phone/`, `components/phone/` | Fabiana |
 | `data/memories-coralie.json` | Coralie (1950s–1970s) |
 | `data/memories-fabiana.json` | Fabiana (1980s–2010s) |
-| `components/ui/`, `lib/`, `app/globals.css`, `app/layout.tsx`, `app/page.tsx` | **SHARED — change only together** |
+| `components/ui/`, `lib/`, `app/api/`, `app/globals.css`, `app/layout.tsx`, `app/page.tsx` | **SHARED — change only together** |
 
 Photos, videos and sounds go in `public/memories/` (e.g. `public/memories/punks-1.jpg`) and are linked from the JSON files.
 

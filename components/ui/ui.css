@@ -52,3 +52,14 @@
 
 /* Decade: the year in its own typeface */
 .ui-decade { line-height: .9; letter-spacing: -.01em; }
+
+/* iPad shell (1180 × 820 landscape): header like Coralie's — white pills on grey */
+.ui-ipad { height: 100dvh; min-height: 640px; display: flex; flex-direction: column; gap: 20px; padding: 20px 28px 24px; background: var(--bg); overflow: hidden; }
+.ui-ipad__head { display: flex; align-items: center; gap: 8px; flex: none; }
+.ui-ipad__circle { width: 40px; height: 40px; border-radius: 50%; background: var(--surface); display: inline-flex; align-items: center; justify-content: center; flex: none; }
+.ui-ipad__crumb { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 20px; background: var(--surface); font-size: 15px; white-space: nowrap; }
+.ui-ipad__crumb-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 2px var(--ink); }
+.ui-ipad__wall { margin: 0 auto; display: inline-flex; align-items: center; gap: 10px; height: 40px; padding: 0 16px 0 12px; border-radius: 20px; background: var(--surface); font-size: 14px; white-space: nowrap; }
+.ui-ipad__wall b { font-size: 10.5px; letter-spacing: .03em; text-transform: uppercase; color: var(--muted); }
+.ui-ipad__spacer { width: 88px; flex: none; }
+.ui-ipad__body { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 18px; }

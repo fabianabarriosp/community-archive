@@ -4,6 +4,11 @@ import Heading from '@/components/ui/Heading';
 
 const groups: { title: string; who: string; links: [string, string][] }[] = [
   { title: 'iPad', who: 'Coralie', links: [] },
+  { title: 'iPad', who: 'Fabiana', links: [
+    ['/ipad/collection?c=punks-at-the-pub', 'I7 · Collection p1'], ['/ipad/collection?c=punks-at-the-pub&p=2', 'I7 · Collection p2'],
+    ['/ipad/memory?m=punks-1', 'I8 · Memory: photo'], ['/ipad/memory?m=punks-4', 'I8 · Memory: video'], ['/ipad/memory?m=punks-2', 'I8 · Memory: music'],
+    ['/ipad/add?c=punks-at-the-pub', 'I9 · Add your memory'], ['/ipad/desk?c=punks-at-the-pub', 'I10 · Library desk'],
+  ] },
   { title: 'Wall', who: 'Coralie + Fabiana', links: [['/wall/video', 'W6 · Video playing'], ['/wall/adding', 'W7 · Adding a memory']] },
   { title: 'Phone', who: 'Fabiana', links: [
     ['/phone/upload?c=punks-at-the-pub', 'P1 · Upload form'], ['/phone/upload/thanks?c=punks-at-the-pub', 'P1 · Thank you'],
@@ -17,7 +22,7 @@ export default function Home() {
     <main style={{ maxWidth: 900, margin: '0 auto', padding: '48px 24px', display: 'grid', gap: 32 }}>
       <Heading kicker="Royal Library · prototype" title="Memories of Eindhoven" sub="All screens. Open a wall screen in a second window to see the phone and iPad talk to it." />
       {groups.map(g => (
-        <section key={g.title}>
+        <section key={g.title + g.who}>
           <p className="ui-heading__kicker">{g.title} · {g.who}</p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
             {g.links.length ? g.links.map(([href, label]) => <Link key={href} href={href} className="ui-tag">{label}</Link>) : <span className="ui-card__meta">No screens yet</span>}

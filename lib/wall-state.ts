@@ -1,19 +1,14 @@
 'use client';
 // SHARED — change only together with Coralie.
-// How the iPad (and the phone) tell the wall what to show.
-//
-// Prototype version: works between browser tabs/windows on the SAME computer.
-// Open the iPad screen in one window and the wall in another — when one calls
-// setWallState(...), the other updates straight away.
-// (For real separate devices we later swap this for a small server; the rest of
-// the code can stay the same because everyone only uses these functions.)
+// How the iPad and the phone tell the wall what to show.
+// Works across devices on the same Wi-Fi: everyone talks to /api/wall on the laptop.
+// Use only these functions: setWallState(...) to send, useWallState(...) on wall screens to listen.
 
 import { useEffect, useState } from 'react';
 
 export type WallScreen =
-  | 'intro' | 'overview' | 'preview' | 'empty'      // Coralie
-  | 'collection' | 'memory' | 'video' | 'sound'     // shared / Fabiana
-  | 'adding';                                        // Fabiana
+  | 'intro' | 'overview' | 'preview' | 'empty'           // Coralie
+  | 'collection' | 'memory' | 'video' | 'sound' | 'adding'; // Fabiana
 
 export type WallState = {
   screen: WallScreen;
@@ -22,31 +17,29 @@ export type WallState = {
   page?: number;
 };
 
-const KEY = 'community-archive:wall-state';
-const CHANNEL = 'community-archive:wall';
-
-export function setWallState(state: WallState) {
+export async function setWallState(state: WallState) {
   if (typeof window === 'undefined') return;
-  localStorage.setItem(KEY, JSON.stringify(state));
-  try { new BroadcastChannel(CHANNEL).postMessage(state); } catch { /* old browser: storage event still works */ }
+  try {
+    await fetch('/api/wall', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(state) });
+  } catch { /* offline: ignore in the prototype */ }
 }
 
-export function getWallState(): WallState | null {
-  if (typeof window === 'undefined') return null;
-  try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch { return null; }
-}
-
-/** Use on wall screens: returns the latest state and re-renders when it changes. */
+/** Use on wall screens: returns the latest state and updates about every second. */
 export function useWallState(fallback: WallState): WallState {
   const [state, setState] = useState<WallState>(fallback);
   useEffect(() => {
-    const saved = getWallState();
-    if (saved) setState(saved);
-    let channel: BroadcastChannel | null = null;
-    try { channel = new BroadcastChannel(CHANNEL); channel.onmessage = e => setState(e.data); } catch {}
-    const onStorage = (e: StorageEvent) => { if (e.key === KEY && e.newValue) setState(JSON.parse(e.newValue)); };
-    window.addEventListener('storage', onStorage);
-    return () => { channel?.close(); window.removeEventListener('storage', onStorage); };
+    let version = -1;
+    let stop = false;
+    async function check() {
+      try {
+        const res = await fetch('/api/wall', { cache: 'no-store' });
+        const data = await res.json();
+        if (!stop && data.version !== version) { version = data.version; if (data.version > 0) setState(data.state); }
+      } catch { /* try again next time */ }
+    }
+    check();
+    const timer = setInterval(check, 800);
+    return () => { stop = true; clearInterval(timer); };
   }, []);
   return state;
 }

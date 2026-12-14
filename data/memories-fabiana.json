@@ -1,66 +1,25 @@
 {
   "collections": [
     {
-      "id": "gabber-raves",
-      "title": "Gabber raves",
-      "theme": "Gabber",
-      "decade": "1990s",
-      "place": "Strijp"
-    },
-    {
-      "id": "student-houses",
-      "title": "Student houses",
-      "theme": "Students",
+      "id": "glow-2000s",
+      "title": "GLOW light festival",
+      "theme": "GLOW",
+      "category": "event",
       "decade": "2000s",
-      "place": "Woensel-Zuid"
+      "place": "Centrum"
     }
   ],
   "memories": [
     {
-      "id": "gabber-01",
-      "collectionId": "gabber-raves",
+      "id": "glow-01",
+      "collectionId": "glow-2000s",
       "type": "photo",
-      "title": "First rave at the Strijp hall",
-      "decade": "1990s",
-      "place": "Strijp",
-      "sharedBy": "[name]",
-      "story": "[2–4 sentences, first person]",
-      "src": "/memories/1990s/gabber-01.jpg"
-    },
-    {
-      "id": "gabber-02",
-      "collectionId": "gabber-raves",
-      "type": "audio",
-      "title": "The track everybody knew",
-      "decade": "1990s",
-      "place": "Strijp",
-      "sharedBy": "[name]",
-      "src": "/memories/1990s/gabber-02.mp3",
-      "cover": "/memories/1990s/gabber-02-cover.jpg",
-      "duration": "0:45"
-    },
-    {
-      "id": "gabber-03",
-      "collectionId": "gabber-raves",
-      "type": "video",
-      "title": "Dancing until the lights came on",
-      "decade": "1990s",
-      "place": "Strijp",
-      "sharedBy": "[name]",
-      "src": "/memories/1990s/gabber-03.mp4",
-      "cover": "/memories/1990s/gabber-03.jpg",
-      "duration": "0:20",
-      "subtitles": "[one line of what you hear, or leave empty]"
-    },
-    {
-      "id": "students-01",
-      "collectionId": "student-houses",
-      "type": "photo",
-      "title": "Our kitchen on a Sunday",
+      "title": "The first GLOW nights",
       "decade": "2000s",
-      "place": "Woensel-Zuid",
-      "sharedBy": "[name]",
-      "src": "/memories/2000s/students-01.jpg"
+      "place": "Centrum",
+      "sharedBy": "Wikimedia Commons",
+      "story": "The whole city came out to walk the light route in November.",
+      "src": "/memories/2000s/glow-01.jpg"
     }
   ]
 }

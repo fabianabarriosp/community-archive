@@ -1,18 +1,66 @@
 {
   "collections": [
-    { "id": "punks-at-the-pub", "title": "Punks at the pub", "theme": "Punk", "decade": "1980s", "place": "Centrum" },
-    { "id": "gabber-raves", "title": "Gabber raves", "theme": "Gabber", "decade": "1990s", "place": "Strijp" },
-    { "id": "match-day", "title": "Match day", "theme": "Football", "decade": "1980s", "place": "Stratum" },
-    { "id": "intro-week", "title": "Intro week and campus", "theme": "Students", "decade": "2010s", "place": "Woensel-Zuid" }
+    {
+      "id": "gabber-raves",
+      "title": "Gabber raves",
+      "theme": "Gabber",
+      "decade": "1990s",
+      "place": "Strijp"
+    },
+    {
+      "id": "student-houses",
+      "title": "Student houses",
+      "theme": "Students",
+      "decade": "2000s",
+      "place": "Woensel-Zuid"
+    }
   ],
   "memories": [
-    { "id": "punks-1", "collectionId": "punks-at-the-pub", "type": "photo", "title": "Saturday night before the gig", "decade": "1980s", "place": "Centrum", "sharedBy": "Joost", "story": "We met here before every concert. The hair took longer than the bus ride, and nobody ever paid for the first round.", "src": "/memories/punks-1.jpg" },
-    { "id": "punks-2", "collectionId": "punks-at-the-pub", "type": "audio", "title": "The jukebox corner", "decade": "1980s", "place": "Centrum", "sharedBy": "Mieke", "story": "This song played every Saturday. If you put a coin in, everybody knew it was you.", "src": "/memories/punks-2.mp3", "cover": "/memories/punks-2-cover.jpg", "duration": "0:45" },
-    { "id": "punks-3", "collectionId": "punks-at-the-pub", "type": "photo", "title": "Mohawks on the market square", "decade": "1980s", "place": "Centrum", "sharedBy": "Sanne", "src": "/memories/punks-3.jpg" },
-    { "id": "punks-4", "collectionId": "punks-at-the-pub", "type": "video", "title": "Sound check", "decade": "1980s", "place": "Effenaar", "sharedBy": "Ruud", "story": "My brother filmed it on his first camcorder. You can hear the whole pub shouting along.", "src": "/memories/punks-4.mp4", "cover": "/memories/punks-4.jpg", "duration": "0:20", "subtitles": "“One, two… one, two, three, four!”" },
-    { "id": "punks-5", "collectionId": "punks-at-the-pub", "type": "story", "title": "Why we came here", "decade": "1980s", "place": "Centrum", "sharedBy": "Joost", "story": "We met here before every concert. The hair took longer than the bus ride." },
-    { "id": "punks-6", "collectionId": "punks-at-the-pub", "type": "photo", "title": "Leather and safety pins", "decade": "1980s", "place": "Centrum", "sharedBy": "Ans", "src": "/memories/punks-6.jpg" },
-    { "id": "punks-7", "collectionId": "punks-at-the-pub", "type": "photo", "title": "Last bus home", "decade": "1980s", "place": "Centrum", "sharedBy": "Ans", "src": "/memories/punks-7.jpg" },
-    { "id": "punks-8", "collectionId": "punks-at-the-pub", "type": "video", "title": "Stage diving", "decade": "1980s", "place": "Effenaar", "sharedBy": "Ruud", "src": "/memories/punks-8.mp4", "cover": "/memories/punks-8.jpg", "duration": "0:15" }
+    {
+      "id": "gabber-01",
+      "collectionId": "gabber-raves",
+      "type": "photo",
+      "title": "First rave at the Strijp hall",
+      "decade": "1990s",
+      "place": "Strijp",
+      "sharedBy": "[name]",
+      "story": "[2–4 sentences, first person]",
+      "src": "/memories/1990s/gabber-01.jpg"
+    },
+    {
+      "id": "gabber-02",
+      "collectionId": "gabber-raves",
+      "type": "audio",
+      "title": "The track everybody knew",
+      "decade": "1990s",
+      "place": "Strijp",
+      "sharedBy": "[name]",
+      "src": "/memories/1990s/gabber-02.mp3",
+      "cover": "/memories/1990s/gabber-02-cover.jpg",
+      "duration": "0:45"
+    },
+    {
+      "id": "gabber-03",
+      "collectionId": "gabber-raves",
+      "type": "video",
+      "title": "Dancing until the lights came on",
+      "decade": "1990s",
+      "place": "Strijp",
+      "sharedBy": "[name]",
+      "src": "/memories/1990s/gabber-03.mp4",
+      "cover": "/memories/1990s/gabber-03.jpg",
+      "duration": "0:20",
+      "subtitles": "[one line of what you hear, or leave empty]"
+    },
+    {
+      "id": "students-01",
+      "collectionId": "student-houses",
+      "type": "photo",
+      "title": "Our kitchen on a Sunday",
+      "decade": "2000s",
+      "place": "Woensel-Zuid",
+      "sharedBy": "[name]",
+      "src": "/memories/2000s/students-01.jpg"
+    }
   ]
 }

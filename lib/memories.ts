@@ -1,10 +1,15 @@
 // SHARED — change only together with Coralie.
-// Combines both content files, so you never edit the same file at the same time:
-//   data/memories-coralie.json  → 1950s–1970s (Coralie)
-//   data/memories-fabiana.json  → 1980s–2010s (Fabiana)
+// Combines everyone's content file, so nobody edits the same file at the same time:
+//   data/memories-sami.json     → 1950s + 1960s (Sami)
+//   data/memories-coralie.json  → 1970s + 1980s (Coralie)
+//   data/memories-fabiana.json  → 1990s + 2000s (Fabiana)
+//   data/memories-quinn.json    → 2010s (Quinn)
+// The files themselves go in public/memories/<decade>/ — see CONTENT.md.
 
+import sami from '@/data/memories-sami.json';
 import coralie from '@/data/memories-coralie.json';
 import fabiana from '@/data/memories-fabiana.json';
+import quinn from '@/data/memories-quinn.json';
 
 export type MemoryType = 'photo' | 'video' | 'audio' | 'story';
 
@@ -33,7 +38,7 @@ export type Collection = {
 
 type ContentFile = { collections: Collection[]; memories: Memory[] };
 
-const files = [coralie, fabiana] as ContentFile[];
+const files = [sami, coralie, fabiana, quinn] as ContentFile[];
 
 export const collections: Collection[] = files.flatMap(f => f.collections);
 export const memories: Memory[] = files.flatMap(f => f.memories);

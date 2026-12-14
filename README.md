@@ -25,11 +25,13 @@ Open a wall screen (e.g. /wall/adding) in a second browser window: the phone and
 | `app/wall/overview`, `preview`, `sound` | Coralie |
 | `app/wall/video`, `app/wall/adding`, `components/wall/` | Fabiana |
 | `app/phone/`, `components/phone/` | Fabiana |
-| `data/memories-coralie.json` | Coralie (1950s–1970s) |
-| `data/memories-fabiana.json` | Fabiana (1980s–2010s) |
+| `data/memories-sami.json`, `public/memories/1950s`, `1960s` | Sami |
+| `data/memories-coralie.json`, `public/memories/1970s`, `1980s` | Coralie |
+| `data/memories-fabiana.json`, `public/memories/1990s`, `2000s` | Fabiana |
+| `data/memories-quinn.json`, `public/memories/2010s` | Quinn |
 | `components/ui/`, `lib/`, `app/api/`, `app/globals.css`, `app/layout.tsx`, `app/page.tsx` | **SHARED — change only together** |
 
-Photos, videos and sounds go in `public/memories/` (e.g. `public/memories/punks-1.jpg`) and are linked from the JSON files.
+Photos, videos and music: see **CONTENT.md**.
 
 ## Every day
 ```

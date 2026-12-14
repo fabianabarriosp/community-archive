@@ -9,18 +9,12 @@ export default function Start() {
   return (
     <main className="st-page">
       <Mosaic opacity={0.08} />
-      <p className="st-kicker">Royal Library · A community archive</p>
+      <p className="st-kicker">Memories of</p>
       <EindhovenLetters />
-      <p className="st-sub">Discover the city’s memories together on the big screen — and add your own.</p>
-      <nav className="st-actions" aria-label="Open the prototype">
-        <Link href="/present" className="st-btn st-btn--main">▶ Start the presentation</Link>
+      <nav className="st-actions" aria-label="Open">
         <Link href="/ipad" className="st-btn st-btn--line">Open as iPad</Link>
         <Link href="/wall/overview" className="st-btn st-btn--line">Open as wall</Link>
       </nav>
-      <footer className="st-foot">
-        <span>Memories of Eindhoven · high-fidelity prototype</span>
-        <Link href="/screens">All screens</Link>
-      </footer>
     </main>
   );
 }

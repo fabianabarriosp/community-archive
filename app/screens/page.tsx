@@ -3,7 +3,7 @@ import Link from 'next/link';
 import Heading from '@/components/ui/Heading';
 
 const groups: { title: string; who: string; links: [string, string][] }[] = [
-  { title: 'Start', who: 'everyone', links: [['/', 'Start page · EINDHOVEN'], ['/present', 'Presentation mode · iPad + wall']] },
+  { title: 'Start', who: 'everyone', links: [['/', 'Start page · EINDHOVEN']] },
   { title: 'iPad', who: 'Coralie', links: [
     ['/ipad', '(P) Intro - Touch to start'], ['/ipad/discover', '(P) Discover map + Timeline'], ['/ipad/discover?list=closed', '(P) Discover · list closed'],
     ['/ipad/years', '(P) Year Picker'], ['/ipad/empty?place=Woensel-Noord', '(P) Empty Result'], ['/ipad/still-there', '(P) Are you still there?'],
@@ -25,7 +25,7 @@ const groups: { title: string; who: string; links: [string, string][] }[] = [
 export default function Screens() {
   return (
     <main style={{ maxWidth: 900, margin: '0 auto', padding: '48px 24px', display: 'grid', gap: 32 }}>
-      <Heading kicker="Royal Library · prototype" title="Memories of Eindhoven" sub="All screens. Open a wall screen in a second window to see the phone and iPad talk to it." />
+      <Heading title="All screens" sub="Team list. Open a wall screen in a second window to see the iPad and phone talk to it." />
       {groups.map(g => (
         <section key={g.title + g.who}>
           <p className="ui-heading__kicker">{g.title} · {g.who}</p>

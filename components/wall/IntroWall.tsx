@@ -15,8 +15,6 @@ export default function IntroWall() {
       <Mosaic opacity={0.07} />
       <p className="wall-intro__kicker">Memories of</p>
       <EindhovenLetters leaving={leaving} />
-      <p className="wall-intro__sub">Photos, music and stories, shared by the people who lived them.</p>
-      <p className="wall-intro__hint"><span className="ui-tag__dot" /> Touch the screen in front of you to start</p>
     </div>
   );
 }

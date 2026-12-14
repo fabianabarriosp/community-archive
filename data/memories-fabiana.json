@@ -1,4 +1,3 @@
-//GLOW 2000s//
 {
   "collections": [
     {
@@ -7,6 +6,14 @@
       "theme": "GLOW",
       "category": "event",
       "decade": "2000s",
+      "place": "Centrum"
+    },
+    {
+      "id": "carnaval-1990s",
+      "title": "Carnaval",
+      "theme": "Carnaval",
+      "category": "event",
+      "decade": "1990s",
       "place": "Centrum"
     }
   ],
@@ -18,6 +25,7 @@
       "title": "The first GLOW nights",
       "decade": "2000s",
       "place": "Centrum",
+      "sharedBy": "Wikimedia Commons",
       "story": "The whole city came out to walk the light route in November.",
       "src": "/memories/2000s/glow-01.jpg"
     },
@@ -28,6 +36,7 @@
       "title": "Light on the old buildings",
       "decade": "2000s",
       "place": "Centrum",
+      "sharedBy": "Wikimedia Commons",
       "src": "/memories/2000s/glow-02.jpg"
     },
     {
@@ -37,6 +46,7 @@
       "title": "Walking the route",
       "decade": "2000s",
       "place": "Centrum",
+      "sharedBy": "Wikimedia Commons",
       "src": "/memories/2000s/glow-03.jpg"
     },
     {
@@ -46,6 +56,7 @@
       "title": "Colours in the dark",
       "decade": "2000s",
       "place": "Centrum",
+      "sharedBy": "Wikimedia Commons",
       "src": "/memories/2000s/glow-04.jpg"
     },
     {
@@ -55,6 +66,7 @@
       "title": "Everyone looking up",
       "decade": "2000s",
       "place": "Centrum",
+      "sharedBy": "Wikimedia Commons",
       "src": "/memories/2000s/glow-05.jpg"
     },
     {
@@ -64,16 +76,64 @@
       "title": "The last night of GLOW",
       "decade": "2000s",
       "place": "Centrum",
+      "sharedBy": "Wikimedia Commons",
       "src": "/memories/2000s/glow-06.jpg"
-    }
-        {
+    },
+    {
       "id": "glow-07",
       "collectionId": "glow-2000s",
       "type": "video",
-      "title": "waterfalls of light",
+      "title": "Waterfalls of light",
       "decade": "2000s",
       "place": "Centrum",
-      "src": "/memories/2000s/glow-06.jpg"
+      "sharedBy": "YouTube",
+      "src": "/memories/2000s/glow-07.mp4",
+      "cover": "/memories/2000s/glow-06.jpg",
+      "duration": "0:20"
+    },
+
+    {
+      "id": "carnaval-01",
+      "collectionId": "carnaval-1990s",
+      "type": "photo",
+      "title": "Lampegat on the Markt",
+      "decade": "1990s",
+      "place": "Centrum",
+      "sharedBy": "[source]",
+      "story": "Five days of music, costumes and nobody going home early.",
+      "src": "/memories/1990s/carnaval-01.jpg"
+    },
+    {
+      "id": "carnaval-02",
+      "collectionId": "carnaval-1990s",
+      "type": "photo",
+      "title": "The parade comes through",
+      "decade": "1990s",
+      "place": "Centrum",
+      "sharedBy": "[source]",
+      "src": "/memories/1990s/carnaval-02.jpg"
+    },
+    {
+      "id": "carnaval-03",
+      "collectionId": "carnaval-1990s",
+      "type": "photo",
+      "title": "Costumes from the attic",
+      "decade": "1990s",
+      "place": "Centrum",
+      "sharedBy": "[source]",
+      "src": "/memories/1990s/carnaval-03.jpg"
+    },
+    {
+      "id": "carnaval-04",
+      "collectionId": "carnaval-1990s",
+      "type": "video",
+      "title": "Dancing in the street",
+      "decade": "1990s",
+      "place": "Centrum",
+      "sharedBy": "[source]",
+      "src": "/memories/1990s/carnaval-04.mp4",
+      "cover": "/memories/1990s/carnaval-01.jpg",
+      "duration": "0:20"
     }
   ]
 }

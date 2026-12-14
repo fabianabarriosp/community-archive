@@ -1,6 +1,6 @@
 'use client';
 // Fabiana — W7 Adding a memory: the collection fades back and an empty spot waits for the new memory.
-import { useWallState } from '@/lib/wall-state';
+import { useFollowWall } from './useFollowWall';
 import { collections, getCollection, memoriesIn } from '@/lib/memories';
 import Card from '@/components/ui/Card';
 import NumberBadge from '@/components/ui/NumberBadge';
@@ -12,7 +12,7 @@ import './wall.css';
 const SPOTS = [[4.7, 12], [19.8, 6.3], [34.9, 13], [50, 5.7], [65.1, 12.5], [78.1, 6.3]];
 
 export default function AddingWall() {
-  const state = useWallState({ screen: 'adding', collectionId: 'punks-at-the-pub' });
+  const state = useFollowWall(['adding'], { screen: 'adding', collectionId: collections[0]?.id });
   const collection = getCollection(state.collectionId) ?? collections[0];
   const items = memoriesIn(collection.id);
   return (

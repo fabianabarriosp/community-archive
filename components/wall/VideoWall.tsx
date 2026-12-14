@@ -1,7 +1,7 @@
 'use client';
 // Fabiana — W6 One memory: video playing on the wall.
 import { useEffect, useRef, useState } from 'react';
-import { useWallState } from '@/lib/wall-state';
+import { useFollowWall } from './useFollowWall';
 import { getMemory, memories } from '@/lib/memories';
 import NumberBadge from '@/components/ui/NumberBadge';
 import Mosaic from './Mosaic';
@@ -10,7 +10,7 @@ import './wall.css';
 const time = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 
 export default function VideoWall() {
-  const state = useWallState({ screen: 'video', memoryId: 'punks-4' });
+  const state = useFollowWall(['video'], { screen: 'video', memoryId: memories.find(m => m.type === 'video')?.id });
   const memory = getMemory(state.memoryId) ?? memories.find(m => m.type === 'video');
   const ref = useRef<HTMLVideoElement>(null);
   const [now, setNow] = useState(0);

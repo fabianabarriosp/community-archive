@@ -14,7 +14,7 @@ export default function Intro() {
   const [view, setView] = useState<View>(DEFAULT_VIEW);
   const [now, setNow] = useState(0);
 
-  useEffect(() => { sendWall({ screen: 'overview' }); }, []);
+  useEffect(() => { sendWall({ screen: 'intro' }); }, []); // wall shows EINDHOVEN in photos (Fabiana's /wall/intro)
 
   // slow drift so the screen never looks frozen
   useEffect(() => {
@@ -36,12 +36,12 @@ export default function Intro() {
     <div className="ipc-intro">
       <CityMap items={visibleCollections()} view={view} interactive={false} />
 
-      <Link href="/ipad/discover" className="ipc-intro__touch" aria-label="Touch to start" />
+      <Link href="/ipad/how" className="ipc-intro__touch" aria-label="Touch to start" />
 
       <section className="ipc-intro__panel">
         <h1 className="ipc-intro__title">Memories of<br />Eindhoven</h1>
         <p className="ipc-intro__sub">Photos, music and stories,<br />shared by the people who lived them.</p>
-        <Link href="/ipad/discover" className="ipc-start">Touch to start</Link>
+        <Link href="/ipad/how" className="ipc-start">Touch to start</Link>
       </section>
       <section className="ipc-intro__how">
         <p className="ipc-label">How it works</p>

@@ -17,7 +17,7 @@ import SoundWall from './SoundWall';
 import EmptyWall from './EmptyWall';
 
 type Mine = 'overview' | 'preview' | 'sound' | 'empty';
-const FABIANA: Record<string, string> = { video: '/wall/video', adding: '/wall/adding' };
+const FABIANA: Record<string, string> = { intro: '/wall/intro', collection: '/wall/collection', memory: '/wall/memory', video: '/wall/video', adding: '/wall/adding' };
 const QUIET = 90; // seconds: no news from the iPad → an empty screen, a preview or a paused record goes back to the stream
 
 export default function WallCoralie({ force, demo }: { force?: Mine; demo?: Partial<CoralieWallState> }) {

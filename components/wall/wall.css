@@ -40,3 +40,32 @@
 .wall-spot__title { margin: 0; font-size: 2.3vw; font-weight: 400; }
 .wall-spot__note { margin: 0; font-size: 1vw; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--lime); }
 .wall-spot__number { position: absolute; left: -1.9vw; top: -1.9vw; }
+
+/* W1 intro: EINDHOVEN in photos */
+.wall-intro { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.6vw; }
+.wall-intro__kicker { position: relative; margin: 0; font-size: 1.3vw; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--lime); }
+.wall-intro__word { position: relative; display: grid; grid-template-rows: repeat(5, 1.95vw); gap: .25vw; width: 92vw; }
+.wall-intro__tile { border-radius: .15vw; background: #3a3a3a center / cover no-repeat; animation: wall-tile-in .8s both cubic-bezier(.2, .8, .2, 1); }
+.wall-intro__sub { position: relative; margin: 0; font-size: 1.5vw; color: #fff; }
+.wall-intro__hint { position: relative; display: flex; align-items: center; gap: .6vw; margin: 0; font-size: .9vw; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.wall-intro--leaving .wall-intro__tile { transition: transform 1s cubic-bezier(.6, 0, .4, 1), opacity 1s; transform: translate(var(--dx), var(--dy)) scale(.4); opacity: 0; }
+.wall-intro--leaving .wall-intro__kicker, .wall-intro--leaving .wall-intro__sub, .wall-intro--leaving .wall-intro__hint { transition: opacity .6s; opacity: 0; }
+@keyframes wall-tile-in { from { opacity: 0; transform: scale(.5); } to { opacity: 1; transform: none; } }
+
+/* W5 collection deck */
+.wall-deck { position: absolute; inset: 0; }
+.wall-deck__item { position: absolute; width: 18vw; animation: wall-fly .7s both cubic-bezier(.2, .8, .2, 1); }
+@keyframes wall-fly { from { opacity: 0; transform: translateY(6vw) scale(.85); } to { opacity: 1; transform: none; } }
+.wall-pages { position: absolute; right: 5.7vw; bottom: 4.6vw; margin: 0; font-size: 1vw; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+
+/* W6 one memory large */
+.wall-memory { position: absolute; inset: 0; animation: wall-fly .6s both; }
+.wall-memory__image { position: absolute; left: 5.7vw; top: 6vw; width: 54vw; height: 44vw; border-radius: .5vw; background: #222 center / cover no-repeat; outline: .25vw solid var(--lime); }
+.wall-memory__image--square { width: 40vw; height: 40vw; left: 12vw; top: 8vw; }
+.wall-memory__play { position: absolute; left: 1.2vw; bottom: 1.2vw; padding: .5vw 1vw; border-radius: 2vw; background: rgba(0, 0, 0, .75); font-size: .9vw; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.wall-memory__number { position: absolute; left: 3.9vw; top: 4.2vw; }
+.wall-memory__quote { position: absolute; left: 5.7vw; top: 8vw; width: 54vw; margin: 0; font-size: 3.4vw; line-height: 1.25; }
+.wall-memory__text { position: absolute; left: 63.5vw; top: 8vw; width: 30vw; display: flex; flex-direction: column; gap: 1vw; }
+.wall-memory__text h1 { margin: 0; font-size: 3.2vw; font-weight: 400; line-height: 1.1; }
+.wall-memory__meta { margin: 0; font-size: .95vw; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.wall-memory__story { margin: 0; font-size: 1.6vw; line-height: 1.4; color: #ddd; }

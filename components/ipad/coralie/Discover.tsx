@@ -10,17 +10,14 @@ import CityMap from './CityMap';
 import StillThere from './StillThere';
 import { useFlyView } from './useFlyView';
 import { DEFAULT_VIEW } from './geo';
-import { DECADES, EVENT_THEMES, SCENE_THEMES, coverOf, hasSound, pointOf, themes, visibleCollections } from './places';
+import { DECADES, coverOf, hasSound, pointOf, themes, visibleCollections } from './places';
 import { leaveWall, sendWall } from './wall';
 import './coralie.css';
-
-type From = 'map' | 'events' | 'scenes';
 
 export default function Discover({ startDecade = null, startList = true, askStillThere = false }: { startDecade?: string | null; startList?: boolean; askStillThere?: boolean }) {
   const { view, setView, flyTo, zoomBy } = useFlyView(DEFAULT_VIEW);
   const [decade, setDecade] = useState<string | null>(startDecade);
   const [theme, setTheme] = useState<string | null>(null);
-  const [from, setFrom] = useState<From>('map');
   const [query, setQuery] = useState('');
   const [selected, setSelected] = useState<string | null>(null);
   const [listOpen, setListOpen] = useState(startList);
@@ -30,9 +27,8 @@ export default function Discover({ startDecade = null, startList = true, askStil
     return visibleCollections().filter(c =>
       (!decade || c.decade === decade) &&
       (!theme || c.theme === theme) &&
-      (from === 'map' || (from === 'events' ? EVENT_THEMES : SCENE_THEMES).includes(c.theme)) &&
       (!q || [c.title, c.place, c.decade, c.theme].some(t => t.toLowerCase().includes(q))));
-  }, [decade, theme, from, query]);
+  }, [decade, theme, query]);
 
   // the wall follows the filters: the stream glides to the chosen decade
   useEffect(() => { if (!selected) sendWall({ screen: 'overview', decade: decade ?? undefined }); }, [decade, selected]);
@@ -75,12 +71,11 @@ export default function Discover({ startDecade = null, startList = true, askStil
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" /></svg>
           </label>
           <p className="ipc-label">Show memories from</p>
+          {/* schematic: Filter → Open Map of City / Open Event List / Open Sub-Culture List */}
           <div className="ipc-chips">
-            {(['map', 'events', 'scenes'] as From[]).map(f => (
-              <button key={f} type="button" className={`ipc-chip${from === f ? ' ipc-chip--on' : ''}`} aria-pressed={from === f} onClick={() => setFrom(f)}>
-                {f[0].toUpperCase() + f.slice(1)}
-              </button>
-            ))}
+            <span className="ipc-chip ipc-chip--on" aria-current="page">Map</span>
+            <Link className="ipc-chip" href={`/ipad/collections?from=events${decade ? '&decade=' + decade : ''}`}>Events</Link>
+            <Link className="ipc-chip" href={`/ipad/collections?from=scenes${decade ? '&decade=' + decade : ''}`}>Subcultures</Link>
           </div>
         </section>
 
@@ -92,7 +87,7 @@ export default function Discover({ startDecade = null, startList = true, askStil
             ))}
           </div>
           <hr className="ipc-rule" />
-          <p className="ipc-label">Time</p>
+          <div className="ipc-rowlabel"><p className="ipc-label">Time</p><Link href="/ipad/years" className="ipc-more">Pick a year ›</Link></div>
           <div className="ipc-time">
             {DECADES.map((d, i) => (
               <button key={d} type="button" className={`ipc-time__col${decade === d ? ' ipc-time__col--on' : ''}`} aria-pressed={decade === d}

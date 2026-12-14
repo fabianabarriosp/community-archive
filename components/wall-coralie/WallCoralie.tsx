@@ -1,10 +1,10 @@
 'use client';
 // Coralie — the wall. Listens to the iPad (through /api/wall) and shows the right screen, fading between them.
 //   overview → the stream (glides to the chosen decade)
-//   preview  → photos grow where they hang
+//   preview  → photos grow where they hang (picking a collection on the map or in a list, before opening it)
 //   sound    → the record
 //   empty    → nothing here yet
-// If the iPad asks for one of Fabiana's wall screens (video, adding), the wall goes to her page.
+// If the iPad asks for one of Fabiana's wall screens (intro, collection, memory, video, adding), the wall goes to her page.
 // `force` pins one screen, handy for testing a single screen without the iPad.
 
 import { useEffect, useState } from 'react';
@@ -18,7 +18,8 @@ import EmptyWall from './EmptyWall';
 
 type Mine = 'overview' | 'preview' | 'sound' | 'empty';
 const FABIANA: Record<string, string> = { intro: '/wall/intro', collection: '/wall/collection', memory: '/wall/memory', video: '/wall/video', adding: '/wall/adding' };
-const QUIET = 90; // seconds: no news from the iPad → an empty screen, a preview or a paused record goes back to the stream
+// seconds without news from the iPad before the wall falls back to the stream
+const QUIET_EMPTY = 90, QUIET_PREVIEW = 180;
 
 export default function WallCoralie({ force, demo }: { force?: Mine; demo?: Partial<CoralieWallState> }) {
   const router = useRouter();
@@ -31,7 +32,7 @@ export default function WallCoralie({ force, demo }: { force?: Mine; demo?: Part
   const [quiet, setQuiet] = useState(false);
   useEffect(() => {
     setQuiet(false);
-    const t = setTimeout(() => setQuiet(true), QUIET * 1000);
+    const t = setTimeout(() => setQuiet(true), (state.screen === 'empty' || state.screen === 'sound' ? QUIET_EMPTY : QUIET_PREVIEW) * 1000);
     return () => clearTimeout(t);
   }, [state]);
 

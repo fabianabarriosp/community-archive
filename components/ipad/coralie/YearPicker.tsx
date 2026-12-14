@@ -46,7 +46,7 @@ export default function YearPicker() {
 
       <footer className="ipc-years__foot">
         {decade
-          ? <><p className="ipc-caption">The wall shows the {decade}</p><Link className="ipc-open ipc-open--wide" href={`/ipad/discover?decade=${decade}`}>Show on the map</Link></>
+          ? <><p className="ipc-caption">The wall shows the {decade}</p><Link className="ipc-open ipc-open--wide" href={`/ipad/discover?decade=${decade}`}>Show on the map</Link><Link className="ipc-open ipc-open--wide" href={`/ipad/collections?decade=${decade}`}>Show collections</Link></>
           : <p className="ipc-caption">The wall shows all years</p>}
       </footer>
       <StillThere />

@@ -9,7 +9,7 @@ import Button from '@/components/ui/Button';
 import { sendWall } from './wall';
 import './coralie.css';
 
-const IDLE = 75;       // seconds without a touch before we ask
+const IDLE = 60;       // seconds without a touch before we ask (schematic: no touch for 60 s)
 const COUNTDOWN = 20;  // seconds to answer
 
 export default function StillThere({ openNow = false }: { openNow?: boolean }) {

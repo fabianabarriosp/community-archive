@@ -56,5 +56,5 @@ export const countIn = (decade: string) => memories.filter(m => m.decade === dec
 export const themes = () => Array.from(new Set(visibleCollections().map(c => c.theme)));
 
 /** "Show memories from": Map = everything, Events = things that happen once a year, Scenes = subcultures. */
-export const EVENT_THEMES = ['Carnaval', 'Football', 'Philips'];
+export const EVENT_THEMES = ['Carnaval', 'Football', 'Philips', 'GLOW'];
 export const SCENE_THEMES = ['Punk', 'Gabber', 'Students'];

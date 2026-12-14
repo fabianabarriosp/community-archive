@@ -217,3 +217,10 @@
 
 /* the shared white button sits on white panels here: give it an outline so it reads as a button */
 .ipc-panel .ui-button--ghost, .ipc-empty__card .ui-button--ghost { box-shadow: inset 0 0 0 1.5px var(--ink); }
+
+.ipc-chips a.ipc-chip, .ipc-chips span.ipc-chip { display: inline-flex; align-items: center; }
+.ipc-rowlabel { display: flex; align-items: center; justify-content: space-between; }
+.ipc-more { font-size: 12px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.ipc-switch a { min-width: 96px; }
+.ipc-intro__saved { align-self: center; border: 0; background: none; padding: 8px; font-size: 13px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.ipc-intro__qr { position: relative; z-index: 20; }

@@ -4,6 +4,7 @@
 
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
+import QrSheet from '@/components/ipad/fabiana/QrSheet';
 import CityMap from './CityMap';
 import { DEFAULT_VIEW, type View } from './geo';
 import { coverOf, visibleCollections } from './places';
@@ -13,6 +14,7 @@ import './coralie.css';
 export default function Intro() {
   const [view, setView] = useState<View>(DEFAULT_VIEW);
   const [now, setNow] = useState(0);
+  const [qr, setQr] = useState(false);
 
   useEffect(() => { sendWall({ screen: 'intro' }); }, []); // wall shows EINDHOVEN in photos (Fabiana's /wall/intro)
 
@@ -42,6 +44,8 @@ export default function Intro() {
         <h1 className="ipc-intro__title">Memories of<br />Eindhoven</h1>
         <p className="ipc-intro__sub">Photos, music and stories,<br />shared by the people who lived them.</p>
         <Link href="/ipad/how" className="ipc-start">Touch to start</Link>
+        {/* schematic: QR A · Open saved collection (Fabiana's QR sheet, phone opens /phone/saved) */}
+        <button type="button" className="ipc-intro__saved" onClick={() => setQr(true)}>Saved a collection before? Open it</button>
       </section>
       <section className="ipc-intro__how">
         <p className="ipc-label">How it works</p>
@@ -60,6 +64,7 @@ export default function Intro() {
       )}
 
       <p className="ipc-caption ipc-intro__caption">Touch the screen to begin</p>
+      {qr && <div className="ipc-intro__qr"><QrSheet variant="open" onClose={() => setQr(false)} /></div>}
     </div>
   );
 }

@@ -3,7 +3,7 @@
 // its photos grow into big screens where they hang — spread over the wall, not grouped in the middle.
 // The small screens underneath switch off, the rest dims a little.
 
-import { useMemo } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { getCollection, getMemory, memories, memoriesIn, type Memory } from '@/lib/memories';
 import { pictureOf } from '@/components/ipad/coralie/places';
 import Vinyl from './Vinyl';
@@ -54,6 +54,21 @@ export default function Grow({ collectionId, memoryId }: { collectionId?: string
 
   const key = single?.id ?? collection?.id ?? 'none';
 
+  // when the choice changes, the previous big screens shrink back while the new ones grow
+  type Set_ = { key: string; chosen: Memory[]; boxes: Box[] };
+  const prev = useRef<Set_ | null>(null);
+  const [leaving, setLeaving] = useState<Set_ | null>(null);
+  useEffect(() => {
+    const was = prev.current;
+    prev.current = { key, chosen, boxes };
+    if (!was || was.key === key) return;
+    setLeaving(was);
+    const t = setTimeout(() => setLeaving(null), 800);
+    return () => clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [key]);
+  const delay = leaving ? 320 : 0;
+
   return (
     <div className="wc-full wc-grow">
       {wall.map((l, i) => {
@@ -64,7 +79,20 @@ export default function Grow({ collectionId, memoryId }: { collectionId?: string
             left: l.x + 3.5, top: l.y + 3.5, width: l.w - 7, height: l.h - 7,
             opacity: off ? 0 : l.br * (chosen.length ? 0.5 : 1),
             backgroundImage: src ? `url(${src})` : undefined,
+            animationDelay: `${Math.round((l.x / WW) * 520 + (l.y / WH) * 160)}ms`, // screens switch on in a wave
           }} />
+        );
+      })}
+
+      {leaving && leaving.chosen.map((m, i) => {
+        const [x, y, w, h] = leaving.boxes[i];
+        const pic = pictureOf(m);
+        return (
+          <div key={'out' + leaving.key + m.id} className="wc-grown wc-grown--out" style={{ left: x, top: y, width: w, height: h }}>
+            {m.type === 'audio'
+              ? <div className="wc-grown__sound"><Vinyl cover={m.cover} size={Math.min(w, h) * 0.72} /></div>
+              : <span className="wc-grown__img" style={pic ? { backgroundImage: `url(${pic})` } : undefined} />}
+          </div>
         );
       })}
 
@@ -72,7 +100,7 @@ export default function Grow({ collectionId, memoryId }: { collectionId?: string
         const [x, y, w, h] = boxes[i];
         const pic = pictureOf(m);
         return (
-          <div key={key + m.id} className="wc-grown" style={{ left: x, top: y, width: w, height: h, animationDelay: `${i * 120}ms` }}>
+          <div key={key + m.id} className="wc-grown" style={{ left: x, top: y, width: w, height: h, animationDelay: `${delay + i * 120}ms` }}>
             {m.type === 'audio'
               ? <div className="wc-grown__sound"><Vinyl cover={m.cover} size={Math.min(w, h) * 0.72} spinning /></div>
               : <span className="wc-grown__img" style={pic ? { backgroundImage: `url(${pic})` } : undefined} />}

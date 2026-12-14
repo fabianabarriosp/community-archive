@@ -1,48 +1,376 @@
 {
   "collections": [
     {
-      "id": "vastenavond-1977",
-      "title": "Vastenavond, 1977",
+      "id": "carnaval-1970s",
+      "title": "Carnaval",
       "theme": "Carnaval",
+      "category": "event",
       "decade": "1970s",
       "place": "Centrum"
     },
     {
-      "id": "philips-at-work",
-      "title": "Philips at work",
-      "theme": "Philips",
+      "id": "everyday-1970s",
+      "title": "Everyday life",
+      "theme": "Everyday",
+      "category": "everyday",
+      "decade": "1970s",
+      "place": "Centrum"
+    },
+    {
+      "id": "football-1970s",
+      "title": "Football",
+      "theme": "Football",
+      "category": "event",
       "decade": "1970s",
       "place": "Strijp"
     },
     {
-      "id": "wonderland-summer-1976",
-      "title": "Wonderland, summer 1976",
-      "theme": "Everyday",
+      "id": "philips-1970s",
+      "title": "Philips",
+      "theme": "Philips",
+      "category": "event",
+      "decade": "1970s",
+      "place": "Strijp"
+    },
+    {
+      "id": "punk-1970s",
+      "title": "Punk",
+      "theme": "Punk",
+      "category": "scene",
+      "decade": "1970s",
+      "place": "Centrum"
+    },
+    {
+      "id": "students-1970s",
+      "title": "Students",
+      "theme": "Students",
+      "category": "scene",
       "decade": "1970s",
       "place": "Woensel-Zuid"
     },
     {
-      "id": "punks-at-the-pub",
-      "title": "Punks at the pub",
-      "theme": "Punk",
+      "id": "carnaval-1980s",
+      "title": "Carnaval",
+      "theme": "Carnaval",
+      "category": "event",
       "decade": "1980s",
       "place": "Centrum"
+    },
+    {
+      "id": "everyday-1980s",
+      "title": "Everyday life",
+      "theme": "Everyday",
+      "category": "everyday",
+      "decade": "1980s",
+      "place": "Centrum"
+    },
+    {
+      "id": "football-1980s",
+      "title": "Football",
+      "theme": "Football",
+      "category": "event",
+      "decade": "1980s",
+      "place": "Strijp"
+    },
+    {
+      "id": "philips-1980s",
+      "title": "Philips",
+      "theme": "Philips",
+      "category": "event",
+      "decade": "1980s",
+      "place": "Strijp"
+    },
+    {
+      "id": "punks-at-the-pub",
+      "title": "Punk",
+      "theme": "Punk",
+      "category": "scene",
+      "decade": "1980s",
+      "place": "Centrum"
+    },
+    {
+      "id": "students-1980s",
+      "title": "Students",
+      "theme": "Students",
+      "category": "scene",
+      "decade": "1980s",
+      "place": "Woensel-Zuid"
     }
   ],
   "memories": [
     {
       "id": "vastenavond-1977-1",
-      "collectionId": "vastenavond-1977",
+      "collectionId": "carnaval-1970s",
       "type": "photo",
-      "title": "Lampshade hat on the market",
+      "title": "Lampshade hat at Vastenavond, 1977",
       "decade": "1970s",
       "place": "Centrum",
       "sharedBy": "Lotte",
       "src": "/memories/1970s/vastenavond-01.jpg"
     },
     {
+      "id": "carnaval-70-01",
+      "collectionId": "carnaval-1970s",
+      "type": "photo",
+      "title": "The carnaval club, 1973",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/carnaval-01.jpg"
+    },
+    {
+      "id": "carnaval-70-02",
+      "collectionId": "carnaval-1970s",
+      "type": "photo",
+      "title": "The council on the steps, 1975",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/carnaval-02.jpg"
+    },
+    {
+      "id": "carnaval-70-03",
+      "collectionId": "carnaval-1970s",
+      "type": "photo",
+      "title": "The parade has begun",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Nationaal Archief",
+      "src": "/memories/1970s/carnaval-03.jpg"
+    },
+    {
+      "id": "carnaval-70-04",
+      "collectionId": "carnaval-1970s",
+      "type": "photo",
+      "title": "A float in the parade",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Nationaal Archief",
+      "src": "/memories/1970s/carnaval-04.jpg"
+    },
+    {
+      "id": "carnaval-70-05",
+      "collectionId": "carnaval-1970s",
+      "type": "photo",
+      "title": "Prince Carnaval in the parade",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Nationaal Archief",
+      "src": "/memories/1970s/carnaval-05.jpg"
+    },
+    {
+      "id": "carnaval-70-06",
+      "collectionId": "carnaval-1970s",
+      "type": "photo",
+      "title": "Giant heads on the street",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Nationaal Archief",
+      "src": "/memories/1970s/carnaval-06.jpg"
+    },
+    {
+      "id": "carnaval-70-07",
+      "collectionId": "carnaval-1970s",
+      "type": "photo",
+      "title": "The float for ’75",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Nationaal Archief",
+      "src": "/memories/1970s/carnaval-07.jpg"
+    },
+    {
+      "id": "carnaval-70-08",
+      "collectionId": "carnaval-1970s",
+      "type": "photo",
+      "title": "Dressed up in the pub",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/carnaval-08.jpg"
+    },
+    {
+      "id": "carnaval-70-09",
+      "collectionId": "carnaval-1970s",
+      "type": "photo",
+      "title": "Everyone out on the street",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/carnaval-09.jpg"
+    },
+    {
+      "id": "wonderland-summer-1976-1",
+      "collectionId": "everyday-1970s",
+      "type": "photo",
+      "title": "The carousel at Wonderland, 1976",
+      "decade": "1970s",
+      "place": "Woensel-Zuid",
+      "sharedBy": "Marja",
+      "src": "/memories/1970s/wonderland-01.jpg"
+    },
+    {
+      "id": "everyday-70-01",
+      "collectionId": "everyday-1970s",
+      "type": "photo",
+      "title": "Saturday in the city centre",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/everyday-01.jpg"
+    },
+    {
+      "id": "everyday-70-02",
+      "collectionId": "everyday-1970s",
+      "type": "photo",
+      "title": "Summer on the square",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Eindhoven in Beeld",
+      "src": "/memories/1970s/everyday-02.jpg"
+    },
+    {
+      "id": "everyday-70-03",
+      "collectionId": "everyday-1970s",
+      "type": "photo",
+      "title": "Liberation festival, September 1971",
+      "decade": "1970s",
+      "place": "Tongelre",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/everyday-03.jpg"
+    },
+    {
+      "id": "everyday-70-04",
+      "collectionId": "everyday-1970s",
+      "type": "photo",
+      "title": "Sitting on the cobbles",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/everyday-04.jpg"
+    },
+    {
+      "id": "everyday-70-05",
+      "collectionId": "everyday-1970s",
+      "type": "photo",
+      "title": "Shooting gallery at the Woensel fair",
+      "decade": "1970s",
+      "place": "Woensel-Zuid",
+      "sharedBy": "Eindhoven in Beeld",
+      "src": "/memories/1970s/everyday-05.jpg"
+    },
+    {
+      "id": "everyday-70-06",
+      "collectionId": "everyday-1970s",
+      "type": "photo",
+      "title": "Flowers on the square",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Eindhoven in Beeld",
+      "src": "/memories/1970s/everyday-06.jpg"
+    },
+    {
+      "id": "everyday-70-07",
+      "collectionId": "everyday-1970s",
+      "type": "photo",
+      "title": "Drinks at the bar",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/everyday-07.jpg"
+    },
+    {
+      "id": "everyday-70-08",
+      "collectionId": "everyday-1970s",
+      "type": "photo",
+      "title": "Disco Maddox on the Markt",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/everyday-08.jpg"
+    },
+    {
+      "id": "everyday-70-09",
+      "collectionId": "everyday-1970s",
+      "type": "photo",
+      "title": "A night in the café",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/everyday-09.jpg"
+    },
+    {
+      "id": "everyday-70-10",
+      "collectionId": "everyday-1970s",
+      "type": "photo",
+      "title": "Singing in the café",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/everyday-10.jpg"
+    },
+    {
+      "id": "everyday-70-11",
+      "collectionId": "everyday-1970s",
+      "type": "photo",
+      "title": "By the Poort van Kleef",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/everyday-11.jpg"
+    },
+    {
+      "id": "football-70-01",
+      "collectionId": "football-1970s",
+      "type": "photo",
+      "title": "A save in front of the stand",
+      "decade": "1970s",
+      "place": "Strijp",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/football-01.jpg"
+    },
+    {
+      "id": "football-70-02",
+      "collectionId": "football-1970s",
+      "type": "photo",
+      "title": "The PSV team photo",
+      "decade": "1970s",
+      "place": "Strijp",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/football-02.jpg"
+    },
+    {
+      "id": "football-70-03",
+      "collectionId": "football-1970s",
+      "type": "photo",
+      "title": "PSV Eindhoven, 1978",
+      "decade": "1970s",
+      "place": "Strijp",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/football-03.jpg"
+    },
+    {
+      "id": "football-70-04",
+      "collectionId": "football-1970s",
+      "type": "photo",
+      "title": "PSV against Feyenoord",
+      "decade": "1970s",
+      "place": "Strijp",
+      "sharedBy": "Nationaal Archief",
+      "src": "/memories/1970s/football-04.jpg"
+    },
+    {
+      "id": "football-70-05",
+      "collectionId": "football-1970s",
+      "type": "photo",
+      "title": "On the bench against Feyenoord",
+      "decade": "1970s",
+      "place": "Strijp",
+      "sharedBy": "Nationaal Archief",
+      "src": "/memories/1970s/football-05.jpg"
+    },
+    {
       "id": "philips-at-work-1",
-      "collectionId": "philips-at-work",
+      "collectionId": "philips-1970s",
       "type": "photo",
       "title": "The Lichttoren at night shift",
       "decade": "1970s",
@@ -53,7 +381,7 @@
     },
     {
       "id": "philips-at-work-2",
-      "collectionId": "philips-at-work",
+      "collectionId": "philips-1970s",
       "type": "photo",
       "title": "First look at the compact disc",
       "decade": "1970s",
@@ -62,25 +390,474 @@
       "src": "/memories/1970s/philips-02.jpg"
     },
     {
-      "id": "wonderland-summer-1976-1",
-      "collectionId": "wonderland-summer-1976",
+      "id": "philips-70-03",
+      "collectionId": "philips-1970s",
       "type": "photo",
-      "title": "The carousel at Wonderland",
+      "title": "Outside the factory gates",
       "decade": "1970s",
-      "place": "Woensel-Zuid",
-      "sharedBy": "Marja",
-      "src": "/memories/1970s/wonderland-01.jpg"
+      "place": "Strijp",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/philips-03.jpg"
     },
     {
-      "id": "punks-1",
-      "collectionId": "punks-at-the-pub",
+      "id": "philips-70-04",
+      "collectionId": "philips-1970s",
       "type": "photo",
-      "title": "Saturday night before the gig",
+      "title": "Visiting the El Prado camp",
+      "decade": "1970s",
+      "place": "Strijp",
+      "sharedBy": "Nationaal Archief",
+      "src": "/memories/1970s/philips-04.jpg"
+    },
+    {
+      "id": "philips-70-05",
+      "collectionId": "philips-1970s",
+      "type": "photo",
+      "title": "Frits Philips at the Evoluon",
+      "decade": "1970s",
+      "place": "Strijp",
+      "sharedBy": "Nationaal Archief",
+      "src": "/memories/1970s/philips-05.jpg"
+    },
+    {
+      "id": "philips-70-06",
+      "collectionId": "philips-1970s",
+      "type": "photo",
+      "title": "Tito visits the Philips factories",
+      "decade": "1970s",
+      "place": "Strijp",
+      "sharedBy": "Nationaal Archief",
+      "src": "/memories/1970s/philips-06.jpg"
+    },
+    {
+      "id": "philips-70-07",
+      "collectionId": "philips-1970s",
+      "type": "photo",
+      "title": "State visit of President Tito",
+      "decade": "1970s",
+      "place": "Strijp",
+      "sharedBy": "Nationaal Archief",
+      "src": "/memories/1970s/philips-07.jpg"
+    },
+    {
+      "id": "philips-70-08",
+      "collectionId": "philips-1970s",
+      "type": "photo",
+      "title": "Waving from the train",
+      "decade": "1970s",
+      "place": "Strijp",
+      "sharedBy": "Nationaal Archief",
+      "src": "/memories/1970s/philips-08.jpg"
+    },
+    {
+      "id": "punk-70-01",
+      "collectionId": "punk-1970s",
+      "type": "photo",
+      "title": "Leather jackets on the street",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/punk-01.jpg"
+    },
+    {
+      "id": "punk-70-02",
+      "collectionId": "punk-1970s",
+      "type": "photo",
+      "title": "Posing by the planters",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/punk-02.jpg"
+    },
+    {
+      "id": "punk-70-03",
+      "collectionId": "punk-1970s",
+      "type": "photo",
+      "title": "Laughing for the camera",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/punk-03.jpg"
+    },
+    {
+      "id": "punk-70-04",
+      "collectionId": "punk-1970s",
+      "type": "photo",
+      "title": "In front of the youth centre",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/punk-04.jpg"
+    },
+    {
+      "id": "punk-70-05",
+      "collectionId": "punk-1970s",
+      "type": "photo",
+      "title": "In the crowd at a gig",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/punk-05.jpg"
+    },
+    {
+      "id": "punk-70-06",
+      "collectionId": "punk-1970s",
+      "type": "photo",
+      "title": "Crossing the street",
+      "decade": "1970s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/punk-06.jpg"
+    },
+    {
+      "id": "students-70-01",
+      "collectionId": "students-1970s",
+      "type": "photo",
+      "title": "The first computer room",
+      "decade": "1970s",
+      "place": "Woensel-Zuid",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/students-01.jpg"
+    },
+    {
+      "id": "students-70-02",
+      "collectionId": "students-1970s",
+      "type": "photo",
+      "title": "Class photo",
+      "decade": "1970s",
+      "place": "Woensel-Zuid",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/students-02.jpg"
+    },
+    {
+      "id": "students-70-03",
+      "collectionId": "students-1970s",
+      "type": "photo",
+      "title": "Open day at the TH",
+      "decade": "1970s",
+      "place": "Woensel-Zuid",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/students-03.jpg"
+    },
+    {
+      "id": "students-70-04",
+      "collectionId": "students-1970s",
+      "type": "photo",
+      "title": "Information days for girls, March 1970",
+      "decade": "1970s",
+      "place": "Woensel-Zuid",
+      "sharedBy": "TU/e archive",
+      "src": "/memories/1970s/students-04.jpg"
+    },
+    {
+      "id": "students-70-05",
+      "collectionId": "students-1970s",
+      "type": "photo",
+      "title": "In the lab at the TH",
+      "decade": "1970s",
+      "place": "Woensel-Zuid",
+      "sharedBy": "TU/e archive",
+      "src": "/memories/1970s/students-05.jpg"
+    },
+    {
+      "id": "students-70-06",
+      "collectionId": "students-1970s",
+      "type": "photo",
+      "title": "Class photo on the field",
+      "decade": "1970s",
+      "place": "Woensel-Zuid",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/students-06.jpg"
+    },
+    {
+      "id": "students-70-07",
+      "collectionId": "students-1970s",
+      "type": "photo",
+      "title": "Class photo in matching jumpers",
+      "decade": "1970s",
+      "place": "Woensel-Zuid",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/students-07.jpg"
+    },
+    {
+      "id": "students-70-08",
+      "collectionId": "students-1970s",
+      "type": "photo",
+      "title": "Class photo in the classroom",
+      "decade": "1970s",
+      "place": "Woensel-Zuid",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/students-08.jpg"
+    },
+    {
+      "id": "students-70-09",
+      "collectionId": "students-1970s",
+      "type": "photo",
+      "title": "Playing outside the school",
+      "decade": "1970s",
+      "place": "Woensel-Zuid",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/students-09.jpg"
+    },
+    {
+      "id": "students-70-10",
+      "collectionId": "students-1970s",
+      "type": "photo",
+      "title": "Class photo in the schoolyard",
+      "decade": "1970s",
+      "place": "Woensel-Zuid",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/students-10.jpg"
+    },
+    {
+      "id": "students-70-11",
+      "collectionId": "students-1970s",
+      "type": "photo",
+      "title": "The whole school on the steps",
+      "decade": "1970s",
+      "place": "Woensel-Zuid",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/students-11.jpg"
+    },
+    {
+      "id": "students-70-12",
+      "collectionId": "students-1970s",
+      "type": "photo",
+      "title": "Class photo in the snow",
+      "decade": "1970s",
+      "place": "Woensel-Zuid",
+      "sharedBy": "Collected online",
+      "src": "/memories/1970s/students-12.jpg"
+    },
+    {
+      "id": "carnaval-80-01",
+      "collectionId": "carnaval-1980s",
+      "type": "photo",
+      "title": "The prince’s reception, 1984",
       "decade": "1980s",
       "place": "Centrum",
-      "sharedBy": "Joost",
-      "story": "We met here before every concert. The hair took longer than the bus ride, and nobody ever paid for the first round.",
-      "src": "/memories/1980s/punks-1.jpg"
+      "sharedBy": "Collected online",
+      "src": "/memories/1980s/carnaval-01.jpg"
+    },
+    {
+      "id": "carnaval-80-02",
+      "collectionId": "carnaval-1980s",
+      "type": "photo",
+      "title": "The prince with his ladies, 1985",
+      "decade": "1980s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1980s/carnaval-02.jpg"
+    },
+    {
+      "id": "carnaval-80-03",
+      "collectionId": "carnaval-1980s",
+      "type": "photo",
+      "title": "A toast at the club",
+      "decade": "1980s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1980s/carnaval-03.jpg"
+    },
+    {
+      "id": "carnaval-80-04",
+      "collectionId": "carnaval-1980s",
+      "type": "photo",
+      "title": "Hats and wigs",
+      "decade": "1980s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1980s/carnaval-04.jpg"
+    },
+    {
+      "id": "carnaval-80-05",
+      "collectionId": "carnaval-1980s",
+      "type": "photo",
+      "title": "Cheers!",
+      "decade": "1980s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1980s/carnaval-05.jpg"
+    },
+    {
+      "id": "everyday-80-01",
+      "collectionId": "everyday-1980s",
+      "type": "photo",
+      "title": "Frans Plantaz after the race, 1982",
+      "decade": "1980s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1980s/everyday-01.jpg"
+    },
+    {
+      "id": "everyday-80-02",
+      "collectionId": "everyday-1980s",
+      "type": "photo",
+      "title": "The fair comes to town",
+      "decade": "1980s",
+      "place": "Woensel-Zuid",
+      "sharedBy": "Collected online",
+      "src": "/memories/1980s/everyday-02.jpg"
+    },
+    {
+      "id": "everyday-80-03",
+      "collectionId": "everyday-1980s",
+      "type": "photo",
+      "title": "Stalls along the fair",
+      "decade": "1980s",
+      "place": "Woensel-Zuid",
+      "sharedBy": "Collected online",
+      "src": "/memories/1980s/everyday-03.jpg"
+    },
+    {
+      "id": "everyday-80-04",
+      "collectionId": "everyday-1980s",
+      "type": "photo",
+      "title": "The rocket ride",
+      "decade": "1980s",
+      "place": "Woensel-Zuid",
+      "sharedBy": "Collected online",
+      "src": "/memories/1980s/everyday-04.jpg"
+    },
+    {
+      "id": "everyday-80-05",
+      "collectionId": "everyday-1980s",
+      "type": "photo",
+      "title": "Summer at the fair",
+      "decade": "1980s",
+      "place": "Woensel-Zuid",
+      "sharedBy": "Collected online",
+      "src": "/memories/1980s/everyday-05.jpg"
+    },
+    {
+      "id": "everyday-80-06",
+      "collectionId": "everyday-1980s",
+      "type": "photo",
+      "title": "The Pope lands at Eindhoven Airport, 1985",
+      "decade": "1980s",
+      "place": "Eindhoven Airport",
+      "sharedBy": "Collected online",
+      "src": "/memories/1980s/everyday-06.jpg"
+    },
+    {
+      "id": "everyday-80-07",
+      "collectionId": "everyday-1980s",
+      "type": "photo",
+      "title": "A quiet shopping street",
+      "decade": "1980s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1980s/everyday-07.jpg"
+    },
+    {
+      "id": "everyday-80-08",
+      "collectionId": "everyday-1980s",
+      "type": "photo",
+      "title": "Kids on the square",
+      "decade": "1980s",
+      "place": "Centrum",
+      "sharedBy": "Collected online",
+      "src": "/memories/1980s/everyday-08.jpg"
+    },
+    {
+      "id": "football-80-01",
+      "collectionId": "football-1980s",
+      "type": "photo",
+      "title": "Supporters by the bus",
+      "decade": "1980s",
+      "place": "Strijp",
+      "sharedBy": "Collected online",
+      "src": "/memories/1980s/football-01.jpg"
+    },
+    {
+      "id": "football-80-02",
+      "collectionId": "football-1980s",
+      "type": "photo",
+      "title": "After the match in the pub",
+      "decade": "1980s",
+      "place": "Strijp",
+      "sharedBy": "Collected online",
+      "src": "/memories/1980s/football-02.jpg"
+    },
+    {
+      "id": "football-80-03",
+      "collectionId": "football-1980s",
+      "type": "photo",
+      "title": "PSV against Den Haag, 3–0",
+      "decade": "1980s",
+      "place": "Strijp",
+      "sharedBy": "Nationaal Archief",
+      "src": "/memories/1980s/football-03.jpg"
+    },
+    {
+      "id": "football-80-04",
+      "collectionId": "football-1980s",
+      "type": "photo",
+      "title": "Supporters in the stand",
+      "decade": "1980s",
+      "place": "Strijp",
+      "sharedBy": "Nationaal Archief",
+      "src": "/memories/1980s/football-04.jpg"
+    },
+    {
+      "id": "football-80-05",
+      "collectionId": "football-1980s",
+      "type": "photo",
+      "title": "PSV against Ajax, 3–0",
+      "decade": "1980s",
+      "place": "Strijp",
+      "sharedBy": "Nationaal Archief",
+      "src": "/memories/1980s/football-05.jpg"
+    },
+    {
+      "id": "philips-80-01",
+      "collectionId": "philips-1980s",
+      "type": "photo",
+      "title": "Marching against the closures",
+      "decade": "1980s",
+      "place": "Centrum",
+      "sharedBy": "Nationaal Archief",
+      "src": "/memories/1980s/philips-01.jpg"
+    },
+    {
+      "id": "philips-80-02",
+      "collectionId": "philips-1980s",
+      "type": "photo",
+      "title": "“Philips werkdief”",
+      "decade": "1980s",
+      "place": "Centrum",
+      "sharedBy": "Nationaal Archief",
+      "src": "/memories/1980s/philips-02.jpg"
+    },
+    {
+      "id": "philips-80-03",
+      "collectionId": "philips-1980s",
+      "type": "photo",
+      "title": "Flowers for the protest",
+      "decade": "1980s",
+      "place": "Centrum",
+      "sharedBy": "Nationaal Archief",
+      "src": "/memories/1980s/philips-03.jpg"
+    },
+    {
+      "id": "philips-80-04",
+      "collectionId": "philips-1980s",
+      "type": "photo",
+      "title": "Press conference on the reorganisation",
+      "decade": "1980s",
+      "place": "Strijp",
+      "sharedBy": "Nationaal Archief",
+      "src": "/memories/1980s/philips-04.jpg"
+    },
+    {
+      "id": "philips-80-05",
+      "collectionId": "philips-1980s",
+      "type": "photo",
+      "title": "The Spanish minister at El Prado",
+      "decade": "1980s",
+      "place": "Strijp",
+      "sharedBy": "Nationaal Archief",
+      "src": "/memories/1980s/philips-05.jpg"
     },
     {
       "id": "punks-2",
@@ -96,30 +873,6 @@
       "duration": "0:45"
     },
     {
-      "id": "punks-3",
-      "collectionId": "punks-at-the-pub",
-      "type": "photo",
-      "title": "Mohawks on the market square",
-      "decade": "1980s",
-      "place": "Centrum",
-      "sharedBy": "Sanne",
-      "src": "/memories/1980s/punks-3.jpg"
-    },
-    {
-      "id": "punks-4",
-      "collectionId": "punks-at-the-pub",
-      "type": "video",
-      "title": "Sound check",
-      "decade": "1980s",
-      "place": "Effenaar",
-      "sharedBy": "Ruud",
-      "story": "My brother filmed it on his first camcorder. You can hear the whole pub shouting along.",
-      "src": "/memories/1980s/punks-4.mp4",
-      "cover": "/memories/1980s/punks-4.jpg",
-      "duration": "0:20",
-      "subtitles": "“One, two… one, two, three, four!”"
-    },
-    {
       "id": "punks-5",
       "collectionId": "punks-at-the-pub",
       "type": "story",
@@ -130,36 +883,44 @@
       "story": "We met here before every concert. The hair took longer than the bus ride."
     },
     {
-      "id": "punks-6",
+      "id": "punk-80-01",
       "collectionId": "punks-at-the-pub",
       "type": "photo",
-      "title": "Leather and safety pins",
+      "title": "The band on stage",
       "decade": "1980s",
       "place": "Centrum",
-      "sharedBy": "Ans",
-      "src": "/memories/1980s/punks-6.jpg"
+      "sharedBy": "Collected online",
+      "src": "/memories/1980s/punk-01.jpg"
     },
     {
-      "id": "punks-7",
+      "id": "punk-80-02",
       "collectionId": "punks-at-the-pub",
       "type": "photo",
-      "title": "Last bus home",
+      "title": "Double bass and guitar",
       "decade": "1980s",
       "place": "Centrum",
-      "sharedBy": "Ans",
-      "src": "/memories/1980s/punks-7.jpg"
+      "sharedBy": "Collected online",
+      "src": "/memories/1980s/punk-02.jpg"
     },
     {
-      "id": "punks-8",
-      "collectionId": "punks-at-the-pub",
-      "type": "video",
-      "title": "Stage diving",
+      "id": "students-80-01",
+      "collectionId": "students-1980s",
+      "type": "photo",
+      "title": "Class photo in the sun",
       "decade": "1980s",
-      "place": "Effenaar",
-      "sharedBy": "Ruud",
-      "src": "/memories/1980s/punks-8.mp4",
-      "cover": "/memories/1980s/punks-8.jpg",
-      "duration": "0:15"
+      "place": "Woensel-Zuid",
+      "sharedBy": "Collected online",
+      "src": "/memories/1980s/students-01.jpg"
+    },
+    {
+      "id": "students-80-02",
+      "collectionId": "students-1980s",
+      "type": "photo",
+      "title": "Class photo, mid-80s",
+      "decade": "1980s",
+      "place": "Woensel-Zuid",
+      "sharedBy": "Collected online",
+      "src": "/memories/1980s/students-02.jpg"
     }
   ]
 }

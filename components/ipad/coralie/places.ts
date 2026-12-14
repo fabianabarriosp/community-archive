@@ -10,9 +10,18 @@ const SPOTS: Record<string, [number, number]> = {
   'playing-on-the-steps': [5.4545, 51.4195],
   'carnaval-parade': [5.4885, 51.4295],
   'the-city-centre': [5.4772, 51.4374],
-  'vastenavond-1977': [5.4776, 51.4386],
-  'philips-at-work': [5.4575, 51.4478],
-  'wonderland-summer-1976': [5.4745, 51.4605],
+  // Coralie · 1970s + 1980s
+  'carnaval-1970s': [5.4785, 51.4381],   // Markt
+  'carnaval-1980s': [5.4826, 51.4353],   // Stratumseind
+  'everyday-1970s': [5.4762, 51.4400],   // 18 Septemberplein
+  'everyday-1980s': [5.4760, 51.4540],   // Woensel fair
+  'football-1970s': [5.4662, 51.4428],   // Philips Stadion
+  'football-1980s': [5.4705, 51.4402],
+  'philips-1970s': [5.4440, 51.4432],    // Evoluon
+  'philips-1980s': [5.4570, 51.4478],    // Strijp-S
+  'punk-1970s': [5.4868, 51.4392],
+  'students-1970s': [5.4885, 51.4478],   // TH campus
+  'students-1980s': [5.4625, 51.4605],
   // Fabiana's collections
   'punks-at-the-pub': [5.4838, 51.4362],
   'gabber-raves': [5.4672, 51.4418],

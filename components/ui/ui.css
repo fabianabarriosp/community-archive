@@ -1,0 +1,54 @@
+/* SHARED UI — change only together with Coralie. All classes start with "ui-" */
+
+/* Button: lime = main action, black = second action, white = back / cancel */
+.ui-button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 48px; padding: 0 24px; border: 0; border-radius: var(--radius-pill);
+  font-size: 12px; font-weight: 700; letter-spacing: .03em; text-transform: uppercase;
+  cursor: pointer; white-space: nowrap;
+}
+.ui-button--primary { background: var(--lime); color: var(--ink); }
+.ui-button--secondary { background: var(--ink); color: #fff; }
+.ui-button--ghost { background: var(--surface); color: var(--ink); }
+.ui-button--full { width: 100%; }
+.ui-button:disabled { opacity: .4; cursor: default; }
+
+/* Tag: white pill with a lime dot, like "ON THE WALL" */
+.ui-tag {
+  display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px;
+  background: var(--surface); border-radius: var(--radius-pill);
+  font-size: 10.5px; font-weight: 700; letter-spacing: .03em; text-transform: uppercase;
+}
+.ui-tag__dot { width: 7px; height: 7px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 3px var(--ink); }
+.ui-tag--dark { background: var(--ink); color: #fff; }
+.ui-tag--dark .ui-tag__dot { box-shadow: none; }
+
+/* Heading: grey kicker + big regular title */
+.ui-heading__kicker { margin: 0 0 4px; font-size: 11px; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; color: var(--muted); }
+.ui-heading__title { margin: 0; font-weight: 400; letter-spacing: -.01em; line-height: 1.1; }
+.ui-heading--l .ui-heading__title { font-size: 40px; }
+.ui-heading--m .ui-heading__title { font-size: 28px; }
+.ui-heading__sub { margin: 8px 0 0; font-size: 15px; line-height: 1.4; color: var(--muted); }
+
+/* Number badge: matches the numbers on the wall */
+.ui-number {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px; border-radius: 50%; background: var(--lime); color: var(--ink);
+  font-weight: 700; font-size: 16px; flex: none;
+}
+.ui-number--dark { background: var(--ink); color: #fff; }
+.ui-number--xl { width: 72px; height: 72px; font-size: 32px; }
+
+/* Card: photo (or grey placeholder) with an uppercase caption, like Coralie's grid */
+.ui-card { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.ui-card__image {
+  position: relative; aspect-ratio: 4 / 3; border-radius: var(--radius-small);
+  background: #D9DCDA center / cover no-repeat; overflow: hidden;
+}
+.ui-card__number { position: absolute; top: 10px; left: 10px; }
+.ui-card__caption { font-size: 11px; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ui-card__meta { margin-top: -4px; font-size: 12px; color: var(--muted); }
+.ui-card--onwall .ui-card__image { outline: 4px solid var(--lime); outline-offset: -4px; }
+
+/* Decade: the year in its own typeface */
+.ui-decade { line-height: .9; letter-spacing: -.01em; }

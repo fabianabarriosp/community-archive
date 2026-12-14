@@ -1,0 +1,29 @@
+// SHARED — a simple index of all screens, handy for testing. Both of you add your links here.
+import Link from 'next/link';
+import Heading from '@/components/ui/Heading';
+
+const groups: { title: string; who: string; links: [string, string][] }[] = [
+  { title: 'iPad', who: 'Coralie', links: [] },
+  { title: 'Wall', who: 'Coralie + Fabiana', links: [['/wall/video', 'W6 · Video playing'], ['/wall/adding', 'W7 · Adding a memory']] },
+  { title: 'Phone', who: 'Fabiana', links: [
+    ['/phone/upload?c=punks-at-the-pub', 'P1 · Upload form'], ['/phone/upload/thanks?c=punks-at-the-pub', 'P1 · Thank you'],
+    ['/phone/removal?m=punks-1', 'P2 · Removal request'], ['/phone/removal/sent', 'P2 · Request sent'],
+    ['/phone/saved', 'P3 · Saved collections'], ['/phone/saved/done?c=punks-at-the-pub', 'P3 · Saved'],
+  ] },
+];
+
+export default function Home() {
+  return (
+    <main style={{ maxWidth: 900, margin: '0 auto', padding: '48px 24px', display: 'grid', gap: 32 }}>
+      <Heading kicker="Royal Library · prototype" title="Memories of Eindhoven" sub="All screens. Open a wall screen in a second window to see the phone and iPad talk to it." />
+      {groups.map(g => (
+        <section key={g.title}>
+          <p className="ui-heading__kicker">{g.title} · {g.who}</p>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+            {g.links.length ? g.links.map(([href, label]) => <Link key={href} href={href} className="ui-tag">{label}</Link>) : <span className="ui-card__meta">No screens yet</span>}
+          </div>
+        </section>
+      ))}
+    </main>
+  );
+}

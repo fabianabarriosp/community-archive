@@ -1,0 +1,24 @@
+/* SHARED — change only together with Coralie. Same values as lib/tokens.ts */
+:root {
+  --bg: #ECEEED;
+  --surface: #FFFFFF;
+  --ink: #111111;
+  --muted: #8A8D8B;
+  --line: #D5D8D6;
+  --lime: #C8FF2E;
+  --wall: #000000;
+  --radius-pill: 24px;
+  --radius-card: 16px;
+  --radius-small: 8px;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-inter), Inter, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; }
+button, input, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }

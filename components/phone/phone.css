@@ -1,0 +1,62 @@
+/* Fabiana — phone screens. All classes start with "ph-" */
+.ph-shell { min-height: 100dvh; max-width: 430px; margin: 0 auto; background: var(--bg); display: flex; flex-direction: column; }
+.ph-bar {
+  display: flex; align-items: center; gap: 10px; padding: 16px 24px;
+  border-bottom: 1px solid var(--line);
+  font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+}
+.ph-bar__dot { width: 10px; height: 10px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 2px var(--ink); }
+.ph-main { flex: 1; display: flex; flex-direction: column; gap: 16px; padding: 24px 24px 32px; }
+.ph-main--center { padding-top: 48px; }
+.ph-push { flex: 1; min-height: 24px; }
+.ph-label { margin: 6px 0 0; font-size: 11px; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; }
+.ph-small { margin: 0; font-size: 13px; line-height: 1.4; color: var(--muted); }
+
+/* Field */
+.ph-field { display: flex; flex-direction: column; gap: 6px; }
+.ph-field__label { font-size: 11px; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; }
+.ph-field__optional { margin-left: 6px; color: var(--muted); font-weight: 400; text-transform: none; letter-spacing: 0; }
+.ph-field__input {
+  width: 100%; min-height: 48px; padding: 12px 14px; border: 0; border-radius: 14px; background: var(--surface);
+  font-size: 15px; resize: vertical;
+}
+.ph-field__input::placeholder { color: var(--muted); }
+
+/* Upload box */
+.ph-upload {
+  display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 20px 16px;
+  border: 2px dashed var(--ink); border-radius: var(--radius-card); background: var(--surface); text-align: center; cursor: pointer;
+}
+.ph-upload strong { font-size: 12px; letter-spacing: .03em; text-transform: uppercase; }
+.ph-upload span { font-size: 13px; color: var(--muted); }
+.ph-upload input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+
+/* Choice (radio) */
+.ph-choice { display: flex; flex-direction: column; gap: 10px; border: 0; margin: 0; padding: 0; }
+.ph-choice__option {
+  display: flex; align-items: center; gap: 12px; min-height: 50px; padding: 12px 16px;
+  border-radius: 14px; background: var(--surface); cursor: pointer; font-size: 15px;
+}
+.ph-choice__option input { width: 20px; height: 20px; accent-color: var(--ink); margin: 0; }
+.ph-choice__option--on { background: var(--lime); }
+
+/* Consent checkbox */
+.ph-consent { display: flex; align-items: flex-start; gap: 10px; font-size: 13px; line-height: 1.4; cursor: pointer; }
+.ph-consent input { width: 20px; height: 20px; margin: 0; accent-color: var(--ink); flex: none; }
+
+/* Saved row */
+.ph-row { display: flex; align-items: center; gap: 14px; padding: 12px; border-radius: var(--radius-card); background: var(--surface); }
+.ph-row__thumb { width: 64px; height: 64px; border-radius: var(--radius-small); background: #D9DCDA center / cover no-repeat; flex: none; }
+.ph-row__text { flex: 1; min-width: 0; }
+.ph-row__title { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; }
+.ph-row__meta { margin: 4px 0 0; font-size: 12px; color: var(--muted); }
+.ph-row__show {
+  min-height: 36px; padding: 0 16px; border: 0; border-radius: var(--radius-pill); background: var(--ink); color: #fff;
+  font-size: 11px; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; cursor: pointer;
+}
+.ph-row__show--done { background: var(--lime); color: var(--ink); }
+
+/* Steps + done icon */
+.ph-steps { display: flex; flex-direction: column; gap: 14px; margin: 8px 0 0; padding: 0; list-style: none; }
+.ph-steps li { display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.4; }
+.ph-done { width: 64px; height: 64px; border-radius: 50%; background: var(--lime); display: flex; align-items: center; justify-content: center; }

@@ -1,3 +1,4 @@
+//GLOW 2000s//
 {
   "collections": [
     {
@@ -17,9 +18,62 @@
       "title": "The first GLOW nights",
       "decade": "2000s",
       "place": "Centrum",
-      "sharedBy": "Wikimedia Commons",
       "story": "The whole city came out to walk the light route in November.",
       "src": "/memories/2000s/glow-01.jpg"
+    },
+    {
+      "id": "glow-02",
+      "collectionId": "glow-2000s",
+      "type": "photo",
+      "title": "Light on the old buildings",
+      "decade": "2000s",
+      "place": "Centrum",
+      "src": "/memories/2000s/glow-02.jpg"
+    },
+    {
+      "id": "glow-03",
+      "collectionId": "glow-2000s",
+      "type": "photo",
+      "title": "Walking the route",
+      "decade": "2000s",
+      "place": "Centrum",
+      "src": "/memories/2000s/glow-03.jpg"
+    },
+    {
+      "id": "glow-04",
+      "collectionId": "glow-2000s",
+      "type": "photo",
+      "title": "Colours in the dark",
+      "decade": "2000s",
+      "place": "Centrum",
+      "src": "/memories/2000s/glow-04.jpg"
+    },
+    {
+      "id": "glow-05",
+      "collectionId": "glow-2000s",
+      "type": "photo",
+      "title": "Everyone looking up",
+      "decade": "2000s",
+      "place": "Centrum",
+      "src": "/memories/2000s/glow-05.jpg"
+    },
+    {
+      "id": "glow-06",
+      "collectionId": "glow-2000s",
+      "type": "photo",
+      "title": "The last night of GLOW",
+      "decade": "2000s",
+      "place": "Centrum",
+      "src": "/memories/2000s/glow-06.jpg"
+    }
+        {
+      "id": "glow-07",
+      "collectionId": "glow-2000s",
+      "type": "video",
+      "title": "waterfalls of light",
+      "decade": "2000s",
+      "place": "Centrum",
+      "src": "/memories/2000s/glow-06.jpg"
     }
   ]
 }

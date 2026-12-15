@@ -224,3 +224,11 @@
 .ipc-switch a { min-width: 96px; }
 .ipc-intro__saved { align-self: center; border: 0; background: none; padding: 8px; font-size: 13px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .ipc-intro__qr { position: relative; z-index: 20; }
+
+/* one start screen: welcome + how it works + start exploring */
+.ipc-intro__panel { bottom: 24px; width: 400px; padding: 28px 26px 18px; }
+.ipc-steps { list-style: none; margin: 4px 0 18px; padding: 16px 0 0; border-top: 1px solid rgba(0, 0, 0, .08); display: flex; flex-direction: column; gap: 14px; }
+.ipc-steps li { display: flex; gap: 14px; align-items: flex-start; }
+.ipc-steps .ui-number { width: 30px; height: 30px; font-size: 14px; }
+.ipc-steps li > span:last-child { display: flex; flex-direction: column; gap: 2px; font-size: 13.5px; line-height: 1.4; color: var(--muted); }
+.ipc-steps b { font-size: 15px; font-weight: 600; color: var(--ink); }

@@ -1,15 +1,24 @@
 'use client';
-// Coralie — (P) Intro - Touch to start.
-// The city slowly drifts behind a small welcome. Touching anywhere starts; the wall shows the overview.
+// Coralie + Fabiana — (P) Intro: one start screen.
+// Welcome + "How it works" (Fabiana's three steps) + Start exploring, over the slowly drifting city.
+// The wall shows EINDHOVEN in photos; when the map opens, the letters break apart and the stream starts.
+// Touching anywhere also starts. (Replaces the separate /ipad/how step.)
 
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import QrSheet from '@/components/ipad/fabiana/QrSheet';
+import NumberBadge from '@/components/ui/NumberBadge';
 import CityMap from './CityMap';
 import { DEFAULT_VIEW, type View } from './geo';
 import { coverOf, visibleCollections } from './places';
 import { sendWall } from './wall';
 import './coralie.css';
+
+const STEPS = [
+  { title: 'Choose here', text: 'Pick a place on the map or a year, then open a collection.' },
+  { title: 'Watch the big screen', text: 'Everything you choose appears on the wall in front of you.' },
+  { title: 'Take it home, or add yours', text: 'Scan a code to save a collection, or share your own memory.' },
+];
 
 export default function Intro() {
   const [view, setView] = useState<View>(DEFAULT_VIEW);
@@ -38,18 +47,22 @@ export default function Intro() {
     <div className="ipc-intro">
       <CityMap items={visibleCollections()} view={view} interactive={false} />
 
-      <Link href="/ipad/how" className="ipc-intro__touch" aria-label="Touch to start" />
+      <Link href="/ipad/discover" className="ipc-intro__touch" aria-label="Start exploring" />
 
       <section className="ipc-intro__panel">
         <h1 className="ipc-intro__title">Memories of<br />Eindhoven</h1>
         <p className="ipc-intro__sub">Photos, music and stories,<br />shared by the people who lived them.</p>
-        <Link href="/ipad/how" className="ipc-start">Touch to start</Link>
+        <ol className="ipc-steps" aria-label="How it works">
+          {STEPS.map((st, i) => (
+            <li key={st.title}>
+              <NumberBadge n={i + 1} dark={i !== 1} />
+              <span><b>{st.title}</b>{st.text}</span>
+            </li>
+          ))}
+        </ol>
+        <Link href="/ipad/discover" className="ipc-start">Start exploring</Link>
         {/* schematic: QR A · Open saved collection (Fabiana's QR sheet, phone opens /phone/saved) */}
         <button type="button" className="ipc-intro__saved" onClick={() => setQr(true)}>Saved a collection before? Open it</button>
-      </section>
-      <section className="ipc-intro__how">
-        <p className="ipc-label">How it works</p>
-        <p>You choose here. The big screen in front of you shows it.</p>
       </section>
 
       {onWall && (
@@ -63,7 +76,7 @@ export default function Intro() {
         </section>
       )}
 
-      <p className="ipc-caption ipc-intro__caption">Touch the screen to begin</p>
+      <p className="ipc-caption ipc-intro__caption">Touch the screen to start</p>
       {qr && <div className="ipc-intro__qr"><QrSheet variant="open" onClose={() => setQr(false)} /></div>}
     </div>
   );

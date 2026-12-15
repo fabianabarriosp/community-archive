@@ -1,4 +1,266 @@
 {
-  "collections": [],
-  "memories": []
+  "collections": [
+    {
+      "id": "carnaval-2010s",
+      "title": "Carnaval",
+      "theme": "Carnaval",
+      "category": "event",
+      "decade": "2010s",
+      "place": "Centrum"
+    },
+    {
+      "id": "football-2010s",
+      "title": "Football",
+      "theme": "Football",
+      "category": "event",
+      "decade": "2010s",
+      "place": "Strijp"
+    },
+    {
+      "id": "philips-2010s",
+      "title": "Philips",
+      "theme": "Philips",
+      "category": "event",
+      "decade": "2010s",
+      "place": "Strijp"
+    },
+    {
+      "id": "punk-2010s",
+      "title": "Punk",
+      "theme": "Punk",
+      "category": "scene",
+      "decade": "2010s",
+      "place": "Strijp"
+    },
+    {
+      "id": "students-2010s",
+      "title": "Students",
+      "theme": "Students",
+      "category": "scene",
+      "decade": "2010s",
+      "place": "Woensel-Zuid"
+    }
+  ],
+  "memories": [
+    {
+      "id": "carnaval-10-01",
+      "collectionId": "carnaval-2010s",
+      "type": "photo",
+      "title": "A float in the carnival parade, 2026",
+      "decade": "2010s",
+      "place": "Centrum",
+      "sharedBy": "Sander Perquin · CC BY-SA 4.0",
+      "src": "/memories/2010s/carnaval-01.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Carnavalsoptocht_Eindhoven_%282026%29_%281%29.jpg"
+    },
+    {
+      "id": "carnaval-10-02",
+      "collectionId": "carnaval-2010s",
+      "type": "photo",
+      "title": "A snack bar float with the crowd, 2026",
+      "decade": "2010s",
+      "place": "Centrum",
+      "sharedBy": "Sander Perquin · CC BY-SA 4.0",
+      "src": "/memories/2010s/carnaval-02.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Carnavalsoptocht_Eindhoven_%282026%29_%2812%29.jpg"
+    },
+    {
+      "id": "carnaval-10-03",
+      "collectionId": "carnaval-2010s",
+      "type": "photo",
+      "title": "The crowd with the Light Tower behind it, 2026",
+      "decade": "2010s",
+      "place": "Centrum",
+      "sharedBy": "Sander Perquin · CC BY-SA 4.0",
+      "src": "/memories/2010s/carnaval-03.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Carnavalsoptocht_Eindhoven_%282026%29_%287%29.jpg"
+    },
+    {
+      "id": "carnaval-10-04",
+      "collectionId": "carnaval-2010s",
+      "type": "photo",
+      "title": "The parade seen from above, 2026",
+      "decade": "2010s",
+      "place": "18 Septemberplein",
+      "sharedBy": "Sander Perquin · CC BY-SA 4.0",
+      "src": "/memories/2010s/carnaval-04.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Carnavalsoptocht_Eindhoven_%282026%29_%289%29.jpg"
+    },
+    {
+      "id": "football-10-01",
+      "collectionId": "football-2010s",
+      "type": "photo",
+      "title": "Just before PSV – Rangers, 2011",
+      "decade": "2010s",
+      "place": "Philips Stadion",
+      "sharedBy": "zoetnet · CC BY 2.0",
+      "src": "/memories/2010s/football-01.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:PSV_-_Rangers_%282011%29.jpg"
+    },
+    {
+      "id": "football-10-02",
+      "collectionId": "football-2010s",
+      "type": "photo",
+      "title": "The stadium while it was being worked on, 2016",
+      "decade": "2010s",
+      "place": "Philips Stadion",
+      "sharedBy": "yellow book · CC BY 2.0",
+      "src": "/memories/2010s/football-02.jpg",
+      "credit": "https://www.flickr.com/photos/57899800@N00/28318419671"
+    },
+    {
+      "id": "football-10-03",
+      "collectionId": "football-2010s",
+      "type": "photo",
+      "title": "The stadium in the snow, 2010",
+      "decade": "2010s",
+      "place": "Philips Stadion",
+      "sharedBy": "IK's World Trip · CC BY 2.0",
+      "src": "/memories/2010s/football-03.jpg",
+      "credit": "https://www.flickr.com/photos/28238346@N00/4261904423"
+    },
+    {
+      "id": "football-10-04",
+      "collectionId": "football-2010s",
+      "type": "photo",
+      "title": "A PSV mural by Frans, Linda and Donny, 2011",
+      "decade": "2010s",
+      "place": "Near the Philips Stadion",
+      "sharedBy": "FaceMePLS · CC BY 2.0",
+      "src": "/memories/2010s/football-04.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:%27Graffiti_bij_PSV_Stadion%27_Eindhoven_%286516342101%29.jpg"
+    },
+    {
+      "id": "philips-10-01",
+      "collectionId": "philips-2010s",
+      "type": "photo",
+      "title": "The Lichttoren lit up for GLOW, 2018",
+      "decade": "2010s",
+      "place": "Centrum",
+      "sharedBy": "Steven Lek · CC BY-SA 4.0",
+      "src": "/memories/2010s/philips-01.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Lichttoren_Eindhoven_Glow_Festival_2018_1.jpg"
+    },
+    {
+      "id": "philips-10-02",
+      "collectionId": "philips-2010s",
+      "type": "photo",
+      "title": "The Klokgebouw, where the clock spells Philips, 2022",
+      "decade": "2010s",
+      "place": "Strijp-S",
+      "sharedBy": "Ted Potters · Public Domain Mark 1.0",
+      "src": "/memories/2010s/philips-02.jpg",
+      "credit": "https://www.flickr.com/photos/149271704@N02/51923641171"
+    },
+    {
+      "id": "philips-10-03",
+      "collectionId": "philips-2010s",
+      "type": "photo",
+      "title": "One of the first light bulbs on show in the museum, 2025",
+      "decade": "2010s",
+      "place": "Philips Museum",
+      "sharedBy": "S. Perquin · CC BY-SA 4.0",
+      "src": "/memories/2010s/philips-03.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Philips_Museum_gloeilamp.jpg"
+    },
+    {
+      "id": "philips-10-04",
+      "collectionId": "philips-2010s",
+      "type": "photo",
+      "title": "The exhibition \"Retrofuture\" during Dutch Design Week, 2023",
+      "decade": "2010s",
+      "place": "Evoluon",
+      "sharedBy": "Solches · CC BY-SA 4.0",
+      "src": "/memories/2010s/philips-04.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Eindhoven-Evoluon-2023.jpg"
+    },
+    {
+      "id": "punk-10-01",
+      "collectionId": "punk-2010s",
+      "type": "photo",
+      "title": "The band Reno Divorce on stage, 2012",
+      "decade": "2010s",
+      "place": "The Rambler",
+      "sharedBy": "Mpicnl · CC BY-SA 3.0",
+      "src": "/memories/2010s/punk-01.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Reno_Divorce_Live.jpg"
+    },
+    {
+      "id": "punk-10-02",
+      "collectionId": "punk-2010s",
+      "type": "photo",
+      "title": "The Nomads at the Faster and Louder Festival, 2018",
+      "decade": "2010s",
+      "place": "Klokgebouw",
+      "sharedBy": "InfoZZ · CC BY-SA 4.0",
+      "src": "/memories/2010s/punk-02.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:TheNomadsFasterandLouder.jpg"
+    },
+    {
+      "id": "punk-10-03",
+      "collectionId": "punk-2010s",
+      "type": "photo",
+      "title": "Peter Pan Speedrock at Kempenerpop, 2015",
+      "decade": "2010s",
+      "place": "Waalre, next to Eindhoven",
+      "sharedBy": "van_mij · CC BY-SA 2.0",
+      "src": "/memories/2010s/punk-03.jpg",
+      "credit": "https://www.flickr.com/photos/84645678@N00/18798721395"
+    },
+    {
+      "id": "punk-10-04",
+      "collectionId": "punk-2010s",
+      "type": "photo",
+      "title": "A mural of Peter Pan Speedrock, 2022",
+      "decade": "2010s",
+      "place": "Strijp-S",
+      "sharedBy": "Ted Potters · Public Domain Mark 1.0",
+      "src": "/memories/2010s/punk-04.jpg",
+      "credit": "https://www.flickr.com/photos/149271704@N02/51923973299"
+    },
+    {
+      "id": "students-10-01",
+      "collectionId": "students-2010s",
+      "type": "photo",
+      "title": "Team Tech United of TU/e at the RoboCup final, 2013",
+      "decade": "2010s",
+      "place": "Centrum",
+      "sharedBy": "RoboCup2013 · CC BY 2.0",
+      "src": "/memories/2010s/students-01.jpg",
+      "credit": "https://www.flickr.com/photos/80267257@N05/9174279133"
+    },
+    {
+      "id": "students-10-02",
+      "collectionId": "students-2010s",
+      "type": "photo",
+      "title": "Architecture students building with Lego, 2010",
+      "decade": "2010s",
+      "place": "TU/e",
+      "sharedBy": "IK's World Trip · CC BY 2.0",
+      "src": "/memories/2010s/students-02.jpg",
+      "credit": "https://www.flickr.com/photos/28238346@N00/4331907045"
+    },
+    {
+      "id": "students-10-03",
+      "collectionId": "students-2010s",
+      "type": "photo",
+      "title": "A poster that asks for silence in exam weeks, 2014",
+      "decade": "2010s",
+      "place": "TU/e library",
+      "sharedBy": "Misanthropic One · CC BY 2.0",
+      "src": "/memories/2010s/students-03.jpg",
+      "credit": "https://www.flickr.com/photos/22902505@N05/15599397796"
+    },
+    {
+      "id": "students-10-04",
+      "collectionId": "students-2010s",
+      "type": "photo",
+      "title": "STORM, an electric touring motorbike built by students, 2015",
+      "decade": "2010s",
+      "place": "TU/e",
+      "sharedBy": "STORMEindhoven · CC BY 2.0",
+      "src": "/memories/2010s/students-04.jpg",
+      "credit": "https://www.flickr.com/photos/128892772@N04/27521407573"
+    }
+  ]
 }

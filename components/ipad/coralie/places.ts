@@ -22,6 +22,12 @@ const SPOTS: Record<string, [number, number]> = {
   'punk-1970s': [5.4868, 51.4392],
   'students-1970s': [5.4885, 51.4478],   // TH campus
   'students-1980s': [5.4625, 51.4605],
+  // Quinn · 2010s
+  'carnaval-2010s': [5.4752, 51.4396],   // Lichttoren / 18 Septemberplein
+  'football-2010s': [5.4680, 51.4440],   // Philips Stadion
+  'philips-2010s': [5.4585, 51.4492],    // Klokgebouw
+  'punk-2010s': [5.4545, 51.4462],       // Strijp-S
+  'students-2010s': [5.4905, 51.4497],   // TU/e
   // Fabiana's collections
   'punks-at-the-pub': [5.4838, 51.4362],
   'gabber-raves': [5.4672, 51.4418],

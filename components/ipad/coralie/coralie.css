@@ -126,13 +126,13 @@
 .ipc-over__grid { min-height: 0; overflow-y: auto; display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: max-content; gap: 18px 14px; align-content: start; }
 .ipc-tile { position: relative; display: flex; flex-direction: column; }
 .ipc-tile__btn { display: flex; flex-direction: column; gap: 6px; padding: 0; border: 0; background: none; text-align: left; cursor: pointer; }
-.ipc-tile__img { position: relative; display: block; aspect-ratio: 4 / 3; background: #d9dcda center / cover no-repeat; }
+.ipc-tile__img { position: relative; display: block; width: 100%; height: 0; padding-top: 75%; background: #d9dcda center / cover no-repeat; } /* 4:3 box via padding: works on every iPad Safari (aspect-ratio collapses to 0 height on older ones) */
 .ipc-tile--on .ipc-tile__img { outline: 4px solid var(--lime); outline-offset: -4px; }
 .ipc-tile__sound { position: absolute; left: 8px; top: 8px; }
 .ipc-tile__name { font-size: 13px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .ipc-tile__meta { margin-top: -3px; font-size: 11.5px; color: var(--muted); }
 .ipc-tile__open { position: absolute; right: 10px; top: calc((100% - 44px) - 46px); }
-.ipc-tile--empty { aspect-ratio: 4 / 3; justify-content: center; align-items: center; gap: 6px; border: 1.5px dashed rgba(0, 0, 0, .35); text-align: center; padding: 12px; }
+.ipc-tile--empty { min-height: 150px; justify-content: center; align-items: center; gap: 6px; border: 1.5px dashed rgba(0, 0, 0, .35); text-align: center; padding: 12px; }
 .ipc-tile--empty span { font-size: 13px; color: var(--muted); }
 .ipc-switch { grid-column: 1 / -1; justify-self: center; display: flex; padding: 4px; border-radius: 26px; background: #fff; border: 1px solid rgba(0, 0, 0, .1); }
 .ipc-switch a { height: 40px; min-width: 104px; padding: 0 18px; display: inline-flex; align-items: center; justify-content: center; border-radius: 20px; font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }

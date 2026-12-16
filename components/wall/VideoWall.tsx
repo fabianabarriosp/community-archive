@@ -3,11 +3,9 @@
 import { useEffect, useRef, useState } from 'react';
 import { useFollowWall } from './useFollowWall';
 import { getMemory, memories } from '@/lib/memories';
-import NumberBadge from '@/components/ui/NumberBadge';
 import Mosaic from './Mosaic';
 import './wall.css';
 
-const time = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 
 export default function VideoWall() {
   const state = useFollowWall(['video'], { screen: 'video', memoryId: memories.find(m => m.type === 'video')?.id });
@@ -25,7 +23,6 @@ export default function VideoWall() {
   }, [missing, length]);
 
   if (!memory) return null;
-  const number = memories.filter(m => m.collectionId === memory.collectionId).indexOf(memory) + 1;
 
   return (
     <div className="wall-stage">
@@ -38,16 +35,9 @@ export default function VideoWall() {
             onError={() => setMissing(true)} />
         )}
       </div>
-      <span className="wall-video__number"><NumberBadge n={number} xl /></span>
       {memory.subtitles && <div className="wall-subtitle">{memory.subtitles}</div>}
       <div className="wall-progress">
-        <span>▶ Playing</span>
         <div className="wall-progress__track"><div className="wall-progress__fill" style={{ width: `${(now / length) * 100}%` }} /></div>
-        <span>{time(now)} / {time(length)}</span>
-      </div>
-      <div className="wall-video__caption">
-        <h1>{memory.title}</h1>
-        <p>Video · {memory.decade} · {memory.place} · shared by {memory.sharedBy}</p>
       </div>
     </div>
   );

@@ -18,7 +18,7 @@ type Props = {
   labels?: boolean;
 };
 
-const MIN_W = 160, MAX_W = 1000;
+const MIN_W = 45, MAX_W = 1000; // zoom in far enough that every collection stands on its own
 
 export function clampView(v: View): View {
   const w = Math.min(MAX_W, Math.max(MIN_W, v.w));
@@ -48,7 +48,7 @@ export default function CityMap({ items, view, onView, selected, onSelect, inter
   const ox = (size.w - view.w * s) / 2 - view.x * s;
   const oy = (size.h - view.h * s) / 2 - view.y * s;
   const zoom = DEFAULT_VIEW.w / view.w;
-  const grow = Math.min(2.3, Math.max(0.9, 1 + 0.45 * (zoom - 1)));
+  const grow = Math.min(1.35, Math.max(0.85, 1 + 0.15 * (zoom - 1))); // photos grow only a little, so zooming in spreads them apart
 
   // ---------- gestures ----------
   const local = (e: { clientX: number; clientY: number }) => {

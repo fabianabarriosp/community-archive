@@ -61,7 +61,7 @@ export default function SoundCollection({ collection }: { collection: Collection
           <span className="ipc-infotag">{collection.place}</span>
           <span className="ipc-infotag">{collection.decade}</span>
           <span className="ipc-infotag">{items.filter(m => m.type === 'photo').length} photos</span>
-          <span className="ipc-infotag ipc-infotag--dark">♪ {songs.length} sound</span>
+          <span className="ipc-infotag ipc-infotag--dark" aria-label="Has sound">♪</span>
         </div>
         <p className="ipc-label" style={{ marginTop: 10 }}>Photos and sound</p>
         <div className="ipc-sound__rows">
@@ -69,7 +69,7 @@ export default function SoundCollection({ collection }: { collection: Collection
             <button key={m.id} type="button" disabled={m.type !== 'audio'}
               className={`ipc-srow${m.id === song.id ? ' ipc-srow--on' : ''}`} onClick={() => { setSong(m); setAt(0); setPlaying(true); }}>
               <span className={`ipc-srow__img${m.type === 'audio' ? ' ipc-srow__img--disc' : ''}`} style={pictureOf(m) ? { backgroundImage: `url(${pictureOf(m)})` } : undefined} />
-              <span className="ipc-srow__text"><b>{m.title}</b><span>{m.type === 'audio' ? `♪ Sound · ${m.decade} · ${m.duration}` : `Photo · ${m.sharedBy}`}</span></span>
+              <span className="ipc-srow__text"><b>{m.title}</b><span>{m.type === 'audio' ? `Sound · ${m.decade} · ${m.duration}` : `Photo · ${m.sharedBy}`}</span></span>
             </button>
           ))}
         </div>

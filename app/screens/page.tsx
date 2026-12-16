@@ -5,8 +5,8 @@ import Heading from '@/components/ui/Heading';
 const groups: { title: string; who: string; links: [string, string][] }[] = [
   { title: 'Start', who: 'everyone', links: [['/', 'Start page · EINDHOVEN']] },
   { title: 'iPad', who: 'Coralie', links: [
-    ['/ipad', '(P) Intro - Touch to start'], ['/ipad/discover', '(P) Discover map + Timeline'], ['/ipad/discover?list=closed', '(P) Discover · list closed'],
-    ['/ipad/years', '(P) Year Picker'], ['/ipad/empty?place=Woensel-Noord', '(P) Empty Result'], ['/ipad/still-there', '(P) Are you still there?'],
+    ['/ipad', '(P) Intro'], ['/ipad/discover', '(P) Discover map'],
+    ['/ipad/empty?place=Woensel-Noord', '(P) Empty Result'], ['/ipad/still-there', '(P) Are you still there?'],
     ['/ipad/collections', '(P) Collections overview'], ['/ipad/sound?c=carnaval-at-home', '(P) Collection with sound'],
   ] },
   { title: 'iPad', who: 'Fabiana', links: [

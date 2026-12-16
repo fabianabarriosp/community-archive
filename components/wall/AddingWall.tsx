@@ -3,9 +3,7 @@
 import { useFollowWall } from './useFollowWall';
 import { collections, getCollection, memoriesIn } from '@/lib/memories';
 import Card from '@/components/ui/Card';
-import NumberBadge from '@/components/ui/NumberBadge';
 import Mosaic from './Mosaic';
-import WallTitle from './WallTitle';
 import './wall.css';
 
 // Where the six cards sit in the cascade (in vw, top-left corner of each card).
@@ -21,17 +19,13 @@ export default function AddingWall() {
       <div className="wall-cascade" aria-hidden="true">
         {items.slice(0, 6).map((m, i) => (
           <div key={m.id} className="wall-cascade__item" style={{ left: `${SPOTS[i][0]}vw`, top: `${SPOTS[i][1]}vw` }}>
-            <Card image={m.type === 'photo' ? m.src : m.cover} caption={m.title} number={i + 1} />
+            <Card image={m.type === 'photo' ? m.src : m.cover} caption="" />
           </div>
         ))}
       </div>
       <div className="wall-spot">
-        <span className="wall-spot__number"><NumberBadge n={items.length + 1} xl /></span>
         <span className="wall-spot__plus">+</span>
-        <p className="wall-spot__title">Your memory goes here</p>
-        <p className="wall-spot__note">Someone is adding one right now…</p>
       </div>
-      <WallTitle decade={collection.decade} title={collection.title} note="A librarian checks every memory before it shows" />
     </div>
   );
 }

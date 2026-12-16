@@ -13,7 +13,6 @@ export default function IntroWall() {
   return (
     <div className={`wall-stage wall-intro${leaving ? ' wall-intro--leaving' : ''}`}>
       <Mosaic opacity={0.07} />
-      <p className="wall-intro__kicker">Memories of</p>
       <EindhovenLetters leaving={leaving} />
     </div>
   );

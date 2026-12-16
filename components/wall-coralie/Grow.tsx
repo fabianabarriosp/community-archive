@@ -108,11 +108,6 @@ export default function Grow({ collectionId, memoryId }: { collectionId?: string
         );
       })}
 
-      {chosen.length > 0 && (
-        <p className="wc-note" style={{ left: boxes[0][0], top: boxes[0][1] + boxes[0][3] + 14 }} key={'n' + key}>
-          {single ? `${single.title} — ${single.sharedBy}, ${single.decade}` : `${collection?.title} — ${collection?.place}, ${collection?.decade}`}
-        </p>
-      )}
     </div>
   );
 }

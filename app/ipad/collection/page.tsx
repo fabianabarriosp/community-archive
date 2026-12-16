@@ -7,7 +7,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ c
   const { c, p } = await searchParams;
   const collection = getCollection(c) ?? collections[0];
   return (
-    <IpadShell back="/" crumb={`${collection.theme} · ${collection.decade}`} onWall={collection.title}>
+    <IpadShell back="/ipad/discover" crumb={`${collection.theme} · ${collection.decade}`} onWall={collection.title}>
       <CollectionRemote collection={collection} items={memoriesIn(collection.id)} page={Number(p) || 1} />
     </IpadShell>
   );

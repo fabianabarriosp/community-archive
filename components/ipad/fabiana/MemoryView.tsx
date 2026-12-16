@@ -1,10 +1,11 @@
 'use client';
 // Fabiana — I8 One memory: photo, video (play/pause) or music (play/pause).
 // Play/pause here controls what the wall shows.
+// User test 2 (Coralie): one "Memory x of y" (the pager), no tags, only who shared it, no "Show all" (= the back arrow).
+// The ← → arrows replace the page instead of adding to history, so one tap on back always returns to the collection.
 import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import Button from '@/components/ui/Button';
-import NumberBadge from '@/components/ui/NumberBadge';
 import { setWallState } from '@/lib/wall-state';
 import type { Collection, Memory } from '@/lib/memories';
 import QrSheet, { type QrVariant } from './QrSheet';
@@ -56,7 +57,6 @@ export default function MemoryView({ memory, collection, number, total, prevId, 
             </>
           )}
           {memory.type === 'story' && <p className="ipf-story" style={{ padding: 32, fontSize: 24 }}>“{memory.story}”</p>}
-          <span className="ipf-media__number"><NumberBadge n={number} /></span>
           {(memory.type === 'video' || memory.type === 'audio') && (
             <div className="ipf-controls">
               <button className="ipf-play" onClick={toggle} aria-label={playing ? 'Pause' : 'Play'}>{playing ? '❚❚' : '▶'}</button>
@@ -67,9 +67,8 @@ export default function MemoryView({ memory, collection, number, total, prevId, 
         </div>
 
         <div className="ipf-details">
-          <p className="ipf-kicker">{number} of {total} · {collection.title}</p>
           <h1>{memory.title}</h1>
-          <p className="ipf-kicker">{memory.type} · {memory.decade} · {memory.place} · shared by {memory.sharedBy}</p>
+          <p className="ipf-by">Shared by {memory.sharedBy}</p>
           {memory.story && memory.type !== 'story' && <p className="ipf-story">“{memory.story}”</p>}
           <div className="ipf-push" />
           <button className="ipf-isyou" onClick={() => setQr('removal')}>
@@ -77,12 +76,11 @@ export default function MemoryView({ memory, collection, number, total, prevId, 
             <span>Request removal or blur of this {word}. Nobody else can change it.</span>
           </button>
           <div className="ipf-pager">
-            <Link href={prevId ? `/ipad/memory?m=${prevId}` : '#'} className={`ipf-arrow${prevId ? '' : ' ipf-arrow--off'}`} aria-label="Previous memory">←</Link>
+            <Link replace href={prevId ? `/ipad/memory?m=${prevId}` : '#'} className={`ipf-arrow${prevId ? '' : ' ipf-arrow--off'}`} aria-label="Previous memory">←</Link>
             <span>Memory {number} of {total}</span>
-            <Link href={nextId ? `/ipad/memory?m=${nextId}` : '#'} className={`ipf-arrow${nextId ? '' : ' ipf-arrow--off'}`} aria-label="Next memory">→</Link>
+            <Link replace href={nextId ? `/ipad/memory?m=${nextId}` : '#'} className={`ipf-arrow${nextId ? '' : ' ipf-arrow--off'}`} aria-label="Next memory">→</Link>
           </div>
           <div className="ipf-actions">
-            <Button variant="secondary" href={`/ipad/collection?c=${collection.id}`}>Show all {total}</Button>
             <Button onClick={() => setQr('save')}>Save to my phone</Button>
           </div>
         </div>

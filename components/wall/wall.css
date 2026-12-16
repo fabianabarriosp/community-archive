@@ -77,3 +77,10 @@
 @keyframes ev-in { from { opacity: 0; transform: translate(var(--dx), var(--dy)) rotate(var(--r)) scale(.3); } to { opacity: 1; transform: none; } }
 @keyframes ev-out { from { opacity: 1; transform: none; } to { opacity: 0; transform: translate(var(--dx), var(--dy)) rotate(var(--r)) scale(.3); } }
 @media (prefers-reduced-motion: reduce) { .ev-tile, .ev-word--leaving .ev-tile { animation: none; } }
+
+/* User test 2 (Coralie): no text on the projector — the iPad carries the words, the wall shows the memories */
+.wall-stage .ui-card__caption, .wall-stage .ui-card__meta { display: none; }
+.wall-memory__image { left: 50%; top: 50%; width: 72vw; height: 46vw; transform: translate(-50%, -50%); }
+.wall-memory__image--square { width: 46vw; height: 46vw; left: 50%; top: 50%; }
+.wall-memory__quote { left: 50%; top: 50%; width: 70vw; transform: translate(-50%, -50%); text-align: center; }
+.wall-memory__play { width: 4vw; height: 4vw; padding: 0; display: grid; place-items: center; border-radius: 50%; font-size: 1.6vw; }

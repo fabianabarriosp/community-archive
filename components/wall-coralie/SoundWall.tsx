@@ -8,7 +8,6 @@ import { pictureOf } from '@/components/ipad/coralie/places';
 import Vinyl from './Vinyl';
 
 const seconds = (d?: string) => { const [m, s] = (d ?? '0:30').split(':').map(Number); return m * 60 + (s || 0); };
-const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 const BARS = Array.from({ length: 48 }, (_, i) => 0.3 + 0.7 * Math.abs(Math.sin(i * 0.55) * Math.cos(i * 0.21 + 1)));
 
 type Props = { collectionId?: string; memoryId?: string; playing?: boolean; at?: number; sentAt?: number; showPhotos?: boolean };
@@ -45,7 +44,6 @@ export default function SoundWall({ collectionId, memoryId, playing = true, at =
       <div className={`wc-sound__wave${playing ? ' wc-sound__wave--on' : ''}`} aria-hidden="true">
         {BARS.map((b, i) => <span key={i} style={{ height: `${b * 100}%`, animationDelay: `${(i % 7) * -0.17}s`, opacity: i / BARS.length < now / length ? 1 : 0.28 }} />)}
       </div>
-      <p className="wc-sound__line">{song.title} — {song.sharedBy}, {song.decade} <span>{clock(now)} / {clock(length)}</span></p>
     </div>
   );
 }

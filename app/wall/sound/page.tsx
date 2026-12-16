@@ -1,4 +1,4 @@
-// (W) Sound playing (Coralie).  URL: /wall/sound — test page: always shows the record.
+// Test page: the record spinning in the mosaic.  URL: /wall/sound
 import WallCoralie from '@/components/wall-coralie/WallCoralie';
 
 export default function Page() {

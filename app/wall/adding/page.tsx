@@ -1,6 +1,6 @@
-// W7 · Adding a memory.  URL: /wall/adding
-import AddingWall from '@/components/wall/AddingWall';
+// Test page: the empty square waiting for a new memory.  URL: /wall/adding
+import WallCoralie from '@/components/wall-coralie/WallCoralie';
 
 export default function Page() {
-  return <AddingWall />;
+  return <WallCoralie force="adding" demo={{ collectionId: 'carnaval-1970s' }} />;
 }

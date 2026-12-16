@@ -1,6 +1,6 @@
-// W6 · One memory large (Fabiana).  URL: /wall/memory
-import MemoryWall from '@/components/wall/MemoryWall';
+// Test page: the mosaic with one memory big.  URL: /wall/memory
+import WallCoralie from '@/components/wall-coralie/WallCoralie';
 
 export default function Page() {
-  return <MemoryWall />;
+  return <WallCoralie force="memory" demo={{ collectionId: 'carnaval-1970s' }} />;
 }

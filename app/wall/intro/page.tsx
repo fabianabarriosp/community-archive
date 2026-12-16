@@ -1,6 +1,6 @@
-// W1 · Intro on the wall: EINDHOVEN in memory photos (Fabiana).  URL: /wall/intro
-import IntroWall from '@/components/wall/IntroWall';
+// Test page: the start screen shows the line of memories.  URL: /wall/intro
+import WallCoralie from '@/components/wall-coralie/WallCoralie';
 
 export default function Page() {
-  return <IntroWall />;
+  return <WallCoralie force="intro" />;
 }

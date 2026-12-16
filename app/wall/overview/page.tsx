@@ -1,5 +1,5 @@
-// (W) Overview (Coralie).  URL: /wall/overview  ← open THIS one on the projector.
-// It follows the iPad: stream → preview → sound → empty, and jumps to Fabiana's wall pages when needed.
+// The wall (Coralie + Fabiana).  URL: /wall/overview  ← open THIS one on the projector and leave it there.
+// It follows the iPad: the line of memories, or the mosaic with the chosen photos big.
 import WallCoralie from '@/components/wall-coralie/WallCoralie';
 
 export default function Page() {

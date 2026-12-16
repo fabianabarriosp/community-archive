@@ -1,4 +1,4 @@
-// (W) Preview (Coralie).  URL: /wall/preview — test page: always shows the preview (a collection growing in place).
+// Test page: the mosaic with a collection big.  URL: /wall/preview
 import WallCoralie from '@/components/wall-coralie/WallCoralie';
 
 export default function Page() {

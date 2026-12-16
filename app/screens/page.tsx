@@ -14,7 +14,7 @@ const groups: { title: string; who: string; links: [string, string][] }[] = [
     ['/ipad/memory?m=glow-01', 'I8 · Memory: photo'], ['/ipad/memory?m=glow-07', 'I8 · Memory: video'], ['/ipad/memory?m=punks-2', 'I8 · Memory: music'],
     ['/ipad/add?c=carnaval-1990s', 'I9 · Add your memory'], ['/ipad/desk?c=carnaval-1990s', 'I10 · Library desk'],
   ] },
-  { title: 'Wall', who: 'Coralie + Fabiana', links: [['/wall/overview', '(W) Overview · LIVE, open this on the projector'], ['/wall/preview', '(W) Preview'], ['/wall/sound', '(W) Sound playing'], ['/wall/empty', '(W) Empty result'], ['/wall/intro?test', 'W1 · Intro EINDHOVEN'], ['/wall/collection?test', 'W5 · Collection deck'], ['/wall/memory?test', 'W6 · One memory'], ['/wall/video?test', 'W6 · Video playing'], ['/wall/adding?test', 'W7 · Adding a memory']] },
+  { title: 'Wall', who: 'Coralie + Fabiana', links: [['/wall/overview', 'The wall · LIVE, open this on the projector'], ['/wall/collection', 'Mosaic · a collection'], ['/wall/memory', 'Mosaic · one memory'], ['/wall/video', 'Mosaic · video playing'], ['/wall/sound', 'Mosaic · sound playing'], ['/wall/adding', 'Mosaic · adding a memory'], ['/wall/empty', 'Mosaic · nothing found'], ['/wall/intro', 'Line · start screen']] },
   { title: 'Phone', who: 'Fabiana', links: [
     ['/phone/upload?c=carnaval-1990s', 'P1 · Upload form'], ['/phone/upload/thanks?c=carnaval-1990s', 'P1 · Thank you'],
     ['/phone/removal?m=glow-01', 'P2 · Removal request'], ['/phone/removal/sent', 'P2 · Request sent'],

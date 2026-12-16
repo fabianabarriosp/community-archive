@@ -1,4 +1,4 @@
-// (W) Empty result (Coralie).  URL: /wall/empty — test page: always shows "Nothing here yet".
+// Test page: nothing found yet (just the empty square).  URL: /wall/empty
 import WallCoralie from '@/components/wall-coralie/WallCoralie';
 
 export default function Page() {

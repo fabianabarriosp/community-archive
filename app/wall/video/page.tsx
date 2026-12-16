@@ -1,6 +1,6 @@
-// W6 · One memory large — video playing.  URL: /wall/video
-import VideoWall from '@/components/wall/VideoWall';
+// Test page: a video playing in a big square of the mosaic.  URL: /wall/video
+import WallCoralie from '@/components/wall-coralie/WallCoralie';
 
 export default function Page() {
-  return <VideoWall />;
+  return <WallCoralie force="video" />;
 }
